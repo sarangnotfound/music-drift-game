@@ -1,0 +1,1337 @@
+{
+  "when": "2026-11-23T09:02:15.032Z",
+  "analyzer": "analyze() js/analysis.js",
+  "pass": true,
+  "synthetic": [
+    {
+      "id": "steady90",
+      "name": "Steady 90 BPM",
+      "F": 0.956,
+      "precision": 0.935,
+      "recall": 0.977,
+      "continuity": 0.977,
+      "timing_ms": {
+        "mean": -0.6,
+        "median": -0.6,
+        "p95Abs": 1.4,
+        "maxAbs": 1.7
+      },
+      "tempo": {
+        "truthBpm": 90,
+        "estimatedBpm": 90,
+        "ratio": 1
+      },
+      "analyze_ms": 479,
+      "minF": 0.95,
+      "known": "",
+      "pass": true
+    },
+    {
+      "id": "steady128",
+      "name": "Steady 128 BPM",
+      "F": 0.992,
+      "precision": 0.984,
+      "recall": 1,
+      "continuity": 1,
+      "timing_ms": {
+        "mean": -0.9,
+        "median": -0.7,
+        "p95Abs": 2,
+        "maxAbs": 2.3
+      },
+      "tempo": {
+        "truthBpm": 128,
+        "estimatedBpm": 127.9,
+        "ratio": 1
+      },
+      "analyze_ms": 438,
+      "minF": 0.95,
+      "known": "",
+      "pass": true
+    },
+    {
+      "id": "steady174",
+      "name": "Steady 174 BPM",
+      "F": 0.977,
+      "precision": 0.955,
+      "recall": 1,
+      "continuity": 1,
+      "timing_ms": {
+        "mean": -0.7,
+        "median": -0.5,
+        "p95Abs": 1.9,
+        "maxAbs": 2.2
+      },
+      "tempo": {
+        "truthBpm": 87,
+        "estimatedBpm": 87,
+        "ratio": 1
+      },
+      "analyze_ms": 464,
+      "minF": 0.95,
+      "known": "read at half time (87) by design above 160 BPM",
+      "pass": true
+    },
+    {
+      "id": "steady150",
+      "name": "Steady 150 BPM",
+      "F": 0.993,
+      "precision": 0.987,
+      "recall": 1,
+      "continuity": 1,
+      "timing_ms": {
+        "mean": -0.9,
+        "median": -0.9,
+        "p95Abs": 1.9,
+        "maxAbs": 2
+      },
+      "tempo": {
+        "truthBpm": 150,
+        "estimatedBpm": 150,
+        "ratio": 1
+      },
+      "analyze_ms": 437,
+      "minF": 0.95,
+      "known": "",
+      "pass": true
+    },
+    {
+      "id": "ramp",
+      "name": "Ramp 100→130 BPM",
+      "F": 0.993,
+      "precision": 0.987,
+      "recall": 1,
+      "continuity": 1,
+      "timing_ms": {
+        "mean": -0.7,
+        "median": -0.6,
+        "p95Abs": 2,
+        "maxAbs": 2.2
+      },
+      "tempo": {
+        "truthBpm": 115.8,
+        "estimatedBpm": 115.6,
+        "ratio": 0.999
+      },
+      "analyze_ms": 524,
+      "minF": 0.95,
+      "known": "",
+      "pass": true
+    },
+    {
+      "id": "step",
+      "name": "Step change 120→150 BPM at 15 s",
+      "F": 0.985,
+      "precision": 0.971,
+      "recall": 1,
+      "continuity": 1,
+      "timing_ms": {
+        "mean": -0.5,
+        "median": -0.4,
+        "p95Abs": 1.1,
+        "maxAbs": 1.7
+      },
+      "tempo": {
+        "truthBpm": 150,
+        "estimatedBpm": 150,
+        "ratio": 1
+      },
+      "analyze_ms": 600,
+      "minF": 0.95,
+      "known": "",
+      "pass": true
+    },
+    {
+      "id": "stepdown",
+      "name": "Step change 140→110 BPM at 15 s",
+      "F": 0.984,
+      "precision": 0.968,
+      "recall": 1,
+      "continuity": 1,
+      "timing_ms": {
+        "mean": -0.6,
+        "median": -0.5,
+        "p95Abs": 1.8,
+        "maxAbs": 2.3
+      },
+      "tempo": {
+        "truthBpm": 140,
+        "estimatedBpm": 139.5,
+        "ratio": 0.997
+      },
+      "analyze_ms": 413,
+      "minF": 0.95,
+      "known": "",
+      "pass": true
+    },
+    {
+      "id": "step90",
+      "name": "Step change 90→120 BPM at 15 s",
+      "F": 0.925,
+      "precision": 0.907,
+      "recall": 0.942,
+      "continuity": 0.577,
+      "timing_ms": {
+        "mean": -0.6,
+        "median": -0.5,
+        "p95Abs": 1.1,
+        "maxAbs": 1.7
+      },
+      "tempo": {
+        "truthBpm": 120,
+        "estimatedBpm": 119.8,
+        "ratio": 0.998
+      },
+      "analyze_ms": 445,
+      "minF": 0.9,
+      "known": "",
+      "pass": true
+    },
+    {
+      "id": "rubato",
+      "name": "Rubato 110±8 BPM (10 s cycle)",
+      "F": 0.986,
+      "precision": 0.973,
+      "recall": 1,
+      "continuity": 1,
+      "timing_ms": {
+        "mean": -0.7,
+        "median": -0.7,
+        "p95Abs": 1.7,
+        "maxAbs": 1.8
+      },
+      "tempo": {
+        "truthBpm": 110.9,
+        "estimatedBpm": 111,
+        "ratio": 1
+      },
+      "analyze_ms": 446,
+      "minF": 0.95,
+      "known": "",
+      "pass": true
+    },
+    {
+      "id": "human",
+      "name": "Humanised 120 BPM ±12 ms",
+      "F": 0.992,
+      "precision": 0.983,
+      "recall": 1,
+      "continuity": 1,
+      "timing_ms": {
+        "mean": -0.8,
+        "median": -0.7,
+        "p95Abs": 1.9,
+        "maxAbs": 2.2
+      },
+      "tempo": {
+        "truthBpm": 119.6,
+        "estimatedBpm": 119.8,
+        "ratio": 1.002
+      },
+      "analyze_ms": 360,
+      "minF": 0.95,
+      "known": "",
+      "pass": true
+    }
+  ],
+  "tempoSweep": {
+    "pass": true,
+    "exact": 22,
+    "octave": 4,
+    "wrong": 0,
+    "cases": [
+      {
+        "name": "70 BPM",
+        "trueBpm": 70,
+        "detectedBpm": 70,
+        "ratio": 1,
+        "level": 1,
+        "F": 1,
+        "Flevel": 1,
+        "pass": true
+      },
+      {
+        "name": "80 BPM",
+        "trueBpm": 80,
+        "detectedBpm": 79.9,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.95,
+        "Flevel": 0.95,
+        "pass": true
+      },
+      {
+        "name": "90 BPM",
+        "trueBpm": 90,
+        "detectedBpm": 90.1,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.956,
+        "Flevel": 0.956,
+        "pass": true
+      },
+      {
+        "name": "100 BPM",
+        "trueBpm": 100,
+        "detectedBpm": 99.8,
+        "ratio": 1.001,
+        "level": 1,
+        "F": 0.98,
+        "Flevel": 0.98,
+        "pass": true
+      },
+      {
+        "name": "110 BPM",
+        "trueBpm": 110,
+        "detectedBpm": 110,
+        "ratio": 0.999,
+        "level": 1,
+        "F": 0.982,
+        "Flevel": 0.982,
+        "pass": true
+      },
+      {
+        "name": "120 BPM",
+        "trueBpm": 120,
+        "detectedBpm": 120.1,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.992,
+        "Flevel": 0.992,
+        "pass": true
+      },
+      {
+        "name": "130 BPM",
+        "trueBpm": 130,
+        "detectedBpm": 129.7,
+        "ratio": 0.999,
+        "level": 1,
+        "F": 0.992,
+        "Flevel": 0.992,
+        "pass": true
+      },
+      {
+        "name": "140 BPM",
+        "trueBpm": 140,
+        "detectedBpm": 139.9,
+        "ratio": 0.999,
+        "level": 1,
+        "F": 0.993,
+        "Flevel": 0.993,
+        "pass": true
+      },
+      {
+        "name": "150 BPM",
+        "trueBpm": 150,
+        "detectedBpm": 150.2,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.993,
+        "Flevel": 0.993,
+        "pass": true
+      },
+      {
+        "name": "160 BPM",
+        "trueBpm": 160,
+        "detectedBpm": 160.4,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.987,
+        "Flevel": 0.987,
+        "pass": true
+      },
+      {
+        "name": "170 BPM",
+        "trueBpm": 170,
+        "detectedBpm": 84.9,
+        "ratio": 0.5,
+        "level": 0.5,
+        "F": 0.651,
+        "Flevel": 0.976,
+        "pass": true
+      },
+      {
+        "name": "180 BPM",
+        "trueBpm": 180,
+        "detectedBpm": 90.1,
+        "ratio": 0.5,
+        "level": 0.5,
+        "F": 0.662,
+        "Flevel": 0.989,
+        "pass": true
+      },
+      {
+        "name": "190 BPM",
+        "trueBpm": 190,
+        "detectedBpm": 95.1,
+        "ratio": 0.5,
+        "level": 0.5,
+        "F": 0.652,
+        "Flevel": 0.979,
+        "pass": true
+      },
+      {
+        "name": "145 BPM humanised",
+        "trueBpm": 145,
+        "detectedBpm": 144.7,
+        "ratio": 0.998,
+        "level": 1,
+        "F": 0.986,
+        "Flevel": 0.986,
+        "pass": true
+      },
+      {
+        "name": "155 BPM humanised",
+        "trueBpm": 155,
+        "detectedBpm": 155.3,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.987,
+        "Flevel": 0.987,
+        "pass": true
+      },
+      {
+        "name": "165 BPM humanised",
+        "trueBpm": 165,
+        "detectedBpm": 165.3,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.988,
+        "Flevel": 0.988,
+        "pass": true
+      },
+      {
+        "name": "80 BPM backbeat",
+        "trueBpm": 80,
+        "detectedBpm": 79.9,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.95,
+        "Flevel": 0.95,
+        "pass": true
+      },
+      {
+        "name": "100 BPM backbeat",
+        "trueBpm": 100,
+        "detectedBpm": 99.8,
+        "ratio": 1.001,
+        "level": 1,
+        "F": 0.98,
+        "Flevel": 0.98,
+        "pass": true
+      },
+      {
+        "name": "120 BPM backbeat",
+        "trueBpm": 120,
+        "detectedBpm": 120.1,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.992,
+        "Flevel": 0.992,
+        "pass": true
+      },
+      {
+        "name": "140 BPM backbeat",
+        "trueBpm": 140,
+        "detectedBpm": 139.9,
+        "ratio": 0.999,
+        "level": 1,
+        "F": 0.993,
+        "Flevel": 0.993,
+        "pass": true
+      },
+      {
+        "name": "160 BPM backbeat",
+        "trueBpm": 160,
+        "detectedBpm": 160.4,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.987,
+        "Flevel": 0.987,
+        "pass": true
+      },
+      {
+        "name": "180 BPM backbeat",
+        "trueBpm": 180,
+        "detectedBpm": 90.1,
+        "ratio": 0.5,
+        "level": 0.5,
+        "F": 0.667,
+        "Flevel": 1,
+        "pass": true
+      },
+      {
+        "name": "90 BPM syncopated",
+        "trueBpm": 90,
+        "detectedBpm": 90.1,
+        "ratio": 1,
+        "level": 1,
+        "F": 0.956,
+        "Flevel": 0.956,
+        "pass": true
+      },
+      {
+        "name": "110 BPM syncopated",
+        "trueBpm": 110,
+        "detectedBpm": 110,
+        "ratio": 0.999,
+        "level": 1,
+        "F": 0.982,
+        "Flevel": 0.982,
+        "pass": true
+      },
+      {
+        "name": "130 BPM syncopated",
+        "trueBpm": 130,
+        "detectedBpm": 129.7,
+        "ratio": 0.999,
+        "level": 1,
+        "F": 0.992,
+        "Flevel": 0.992,
+        "pass": true
+      },
+      {
+        "name": "150 BPM syncopated",
+        "trueBpm": 150,
+        "detectedBpm": 150.2,
+        "ratio": 0.999,
+        "level": 1,
+        "F": 0.993,
+        "Flevel": 0.993,
+        "pass": true
+      }
+    ]
+  },
+  "hard": {
+    "cases": [
+      {
+        "id": "lead_dry",
+        "name": "Vibrato lead, dry · 120 four",
+        "beatF": 0.994,
+        "beatFlevel": 0.994,
+        "level": 1,
+        "bpm": 120.1,
+        "onsetF": 1,
+        "onsetP": 1,
+        "onsetR": 1,
+        "onsetMedianMs": -0.8,
+        "falseInHeld_perSec": 0,
+        "holds": 5,
+        "holdsOnSustain": 5,
+        "sustains": 5,
+        "sustainsWithHold": 5,
+        "chartNotes": 89,
+        "chartOnSound": 1
+      },
+      {
+        "id": "lead_rev",
+        "name": "Vibrato lead + reverb · 100 backbeat",
+        "beatF": 0.992,
+        "beatFlevel": 0.992,
+        "level": 1,
+        "bpm": 99.8,
+        "onsetF": 1,
+        "onsetP": 1,
+        "onsetR": 1,
+        "onsetMedianMs": 0.1,
+        "falseInHeld_perSec": 0,
+        "holds": 4,
+        "holdsOnSustain": 4,
+        "sustains": 4,
+        "sustainsWithHold": 4,
+        "chartNotes": 73,
+        "chartOnSound": 1
+      },
+      {
+        "id": "lead_heavy",
+        "name": "Vibrato lead + heavy reverb · 140 four",
+        "beatF": 0.989,
+        "beatFlevel": 0.989,
+        "level": 1,
+        "bpm": 139.9,
+        "onsetF": 1,
+        "onsetP": 1,
+        "onsetR": 1,
+        "onsetMedianMs": -1.4,
+        "falseInHeld_perSec": 0,
+        "holds": 5,
+        "holdsOnSustain": 5,
+        "sustains": 5,
+        "sustainsWithHold": 5,
+        "chartNotes": 104,
+        "chartOnSound": 1
+      },
+      {
+        "id": "sparse_rev",
+        "name": "Sparse drums + lead + reverb · 90",
+        "beatF": 0.967,
+        "beatFlevel": 0.967,
+        "level": 1,
+        "bpm": 89.2,
+        "onsetF": 1,
+        "onsetP": 1,
+        "onsetR": 1,
+        "onsetMedianMs": 9,
+        "falseInHeld_perSec": 0,
+        "holds": 3,
+        "holdsOnSustain": 3,
+        "sustains": 3,
+        "sustainsWithHold": 3,
+        "chartNotes": 55,
+        "chartOnSound": 1
+      },
+      {
+        "id": "sparse_slow",
+        "name": "Sparse + lead + heavy reverb · 76",
+        "beatF": 0.941,
+        "beatFlevel": 0.941,
+        "level": 1,
+        "bpm": 75.1,
+        "onsetF": 0.948,
+        "onsetP": 1,
+        "onsetR": 0.902,
+        "onsetMedianMs": 1.7,
+        "falseInHeld_perSec": 0,
+        "holds": 3,
+        "holdsOnSustain": 3,
+        "sustains": 3,
+        "sustainsWithHold": 3,
+        "chartNotes": 45,
+        "chartOnSound": 1
+      },
+      {
+        "id": "legato",
+        "name": "Legato lead (no gaps) · 110 four",
+        "beatF": 0.986,
+        "beatFlevel": 0.986,
+        "level": 1,
+        "bpm": 110,
+        "onsetF": 1,
+        "onsetP": 1,
+        "onsetR": 1,
+        "onsetMedianMs": -1.9,
+        "falseInHeld_perSec": 0,
+        "holds": 4,
+        "holdsOnSustain": 4,
+        "sustains": 4,
+        "sustainsWithHold": 4,
+        "chartNotes": 81,
+        "chartOnSound": 1
+      },
+      {
+        "id": "legato_sp",
+        "name": "Legato lead + sparse drums · 84",
+        "beatF": 0.946,
+        "beatFlevel": 0.946,
+        "level": 1,
+        "bpm": 84.6,
+        "onsetF": 1,
+        "onsetP": 1,
+        "onsetR": 1,
+        "onsetMedianMs": 2.9,
+        "falseInHeld_perSec": 0,
+        "holds": 3,
+        "holdsOnSustain": 3,
+        "sustains": 3,
+        "sustainsWithHold": 3,
+        "chartNotes": 49,
+        "chartOnSound": 1
+      }
+    ],
+    "mean": {
+      "beatFlevel": 0.974,
+      "onsetF": 0.993,
+      "falseInHeld_perSec": 0,
+      "chartOnSound": 1
+    },
+    "holds": {
+      "total": 27,
+      "onSustain": 27,
+      "sustains": 27,
+      "covered": 27
+    },
+    "checks": {
+      "mean onset F >= 0.97": true,
+      "false onsets in held notes <= 0.05/s": true,
+      "hold precision >= 0.9": true,
+      "hold recall >= 0.9": true,
+      "mean beat F@level >= 0.95": true
+    },
+    "holdPrecision": 1,
+    "holdRecall": 1
+  },
+  "charts": {
+    "cases": [
+      {
+        "id": "pop",
+        "name": "Pop · four-on-floor, 8th hats, lead · 120",
+        "bpm": 120.1,
+        "tempoRatio": 1,
+        "labelAccuracy": 0.994,
+        "downbeatAccuracy": 1,
+        "confidence": 0.769,
+        "needsReview": false,
+        "modes": {
+          "legacy": {
+            "easy": {
+              "notes": 36,
+              "perSec": 0.9,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0,
+              "beatHit": 0.61,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 59,
+              "perSec": 1.48,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0.75,
+              "beatHit": 0.746,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 78,
+              "perSec": 1.95,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0.75,
+              "beatHit": 0.746,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          },
+          "events": {
+            "easy": {
+              "notes": 49,
+              "perSec": 1.23,
+              "precision": 1,
+              "timingMedianMs": 0.6,
+              "downbeatHit": 0.85,
+              "beatHit": 0.686,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 88,
+              "perSec": 2.2,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 1,
+              "beatHit": 0.907,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 137,
+              "perSec": 3.42,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 1,
+              "beatHit": 0.915,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          }
+        },
+        "confusion": {
+          "downbeat→downbeat": 20,
+          "8th→8th": 78,
+          "beat→beat": 58,
+          "beat→free": 1
+        }
+      },
+      {
+        "id": "rock",
+        "name": "Rock · backbeat, 16th hats · 100",
+        "bpm": 99.8,
+        "tempoRatio": 1,
+        "labelAccuracy": 0.869,
+        "downbeatAccuracy": 0,
+        "confidence": 0.745,
+        "needsReview": false,
+        "modes": {
+          "legacy": {
+            "easy": {
+              "notes": 33,
+              "perSec": 0.82,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 1,
+              "beatHit": 0.5,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 33,
+              "perSec": 0.82,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 1,
+              "beatHit": 0.5,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 33,
+              "perSec": 0.82,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 1,
+              "beatHit": 0.5,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          },
+          "events": {
+            "easy": {
+              "notes": 48,
+              "perSec": 1.2,
+              "precision": 1,
+              "timingMedianMs": 1.1,
+              "downbeatHit": 0.824,
+              "beatHit": 0.727,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 75,
+              "perSec": 1.88,
+              "precision": 1,
+              "timingMedianMs": 0.9,
+              "downbeatHit": 0.882,
+              "beatHit": 0.894,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 121,
+              "perSec": 3.02,
+              "precision": 1,
+              "timingMedianMs": 0.8,
+              "downbeatHit": 0.706,
+              "beatHit": 0.848,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          }
+        },
+        "confusion": {
+          "downbeat→beat": 17,
+          "16th→16th": 128,
+          "8th→8th": 65,
+          "beat→beat": 32,
+          "beat→downbeat": 16,
+          "beat→free": 1
+        }
+      },
+      {
+        "id": "sync",
+        "name": "Syncopated kick, lead · 110",
+        "bpm": 110,
+        "tempoRatio": 1,
+        "labelAccuracy": 1,
+        "downbeatAccuracy": 0.947,
+        "confidence": 0.778,
+        "needsReview": false,
+        "modes": {
+          "legacy": {
+            "easy": {
+              "notes": 33,
+              "perSec": 0.82,
+              "precision": 1,
+              "timingMedianMs": 1.2,
+              "downbeatHit": 0,
+              "beatHit": 0.458,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 63,
+              "perSec": 1.57,
+              "precision": 1,
+              "timingMedianMs": 1.2,
+              "downbeatHit": 0.778,
+              "beatHit": 0.806,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 88,
+              "perSec": 2.2,
+              "precision": 1,
+              "timingMedianMs": 1.3,
+              "downbeatHit": 0.778,
+              "beatHit": 0.806,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          },
+          "events": {
+            "easy": {
+              "notes": 43,
+              "perSec": 1.07,
+              "precision": 1,
+              "timingMedianMs": 1,
+              "downbeatHit": 1,
+              "beatHit": 0.597,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 81,
+              "perSec": 2.02,
+              "precision": 1,
+              "timingMedianMs": 1.1,
+              "downbeatHit": 1,
+              "beatHit": 0.944,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 127,
+              "perSec": 3.17,
+              "precision": 1,
+              "timingMedianMs": 1.2,
+              "downbeatHit": 1,
+              "beatHit": 0.944,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          }
+        },
+        "confusion": {
+          "downbeat→downbeat": 18,
+          "8th→8th": 71,
+          "beat→beat": 54
+        }
+      },
+      {
+        "id": "shuffle",
+        "name": "Shuffle · triplet hats, backbeat · 96",
+        "bpm": 95.9,
+        "tempoRatio": 1,
+        "labelAccuracy": 0.824,
+        "downbeatAccuracy": 0,
+        "confidence": 0.715,
+        "needsReview": false,
+        "modes": {
+          "legacy": {
+            "easy": {
+              "notes": 32,
+              "perSec": 0.8,
+              "precision": 0.969,
+              "timingMedianMs": 0.5,
+              "downbeatHit": 0.938,
+              "beatHit": 0.492,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 31,
+              "perSec": 0.78,
+              "precision": 1,
+              "timingMedianMs": 0.5,
+              "downbeatHit": 0.938,
+              "beatHit": 0.492,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 31,
+              "perSec": 0.78,
+              "precision": 1,
+              "timingMedianMs": 0.5,
+              "downbeatHit": 0.938,
+              "beatHit": 0.492,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          },
+          "events": {
+            "easy": {
+              "notes": 45,
+              "perSec": 1.13,
+              "precision": 1,
+              "timingMedianMs": 0.6,
+              "downbeatHit": 0.875,
+              "beatHit": 0.714,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 61,
+              "perSec": 1.52,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0.938,
+              "beatHit": 0.968,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 110,
+              "perSec": 2.75,
+              "precision": 1,
+              "timingMedianMs": 1,
+              "downbeatHit": 0.75,
+              "beatHit": 0.873,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          }
+        },
+        "confusion": {
+          "downbeat→free": 1,
+          "triplet→free": 1,
+          "triplet→triplet": 123,
+          "beat→beat": 31,
+          "beat→downbeat": 16,
+          "downbeat→beat": 15
+        }
+      },
+      {
+        "id": "ballad",
+        "name": "Weak percussion · sparse drums + lead · 76",
+        "bpm": 150.1,
+        "tempoRatio": 1.98,
+        "labelAccuracy": 0.469,
+        "downbeatAccuracy": 0.44,
+        "confidence": 0.531,
+        "needsReview": false,
+        "modes": {
+          "legacy": {
+            "easy": {
+              "notes": 43,
+              "perSec": 1.07,
+              "precision": 0.721,
+              "timingMedianMs": 0.9,
+              "downbeatHit": 0.846,
+              "beatHit": 0.8,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 75,
+              "perSec": 1.88,
+              "precision": 0.6,
+              "timingMedianMs": 6.8,
+              "downbeatHit": 0.846,
+              "beatHit": 0.84,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 75,
+              "perSec": 1.88,
+              "precision": 0.6,
+              "timingMedianMs": 6.8,
+              "downbeatHit": 0.846,
+              "beatHit": 0.84,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          },
+          "events": {
+            "easy": {
+              "notes": 37,
+              "perSec": 0.93,
+              "precision": 1,
+              "timingMedianMs": 1.2,
+              "downbeatHit": 0.923,
+              "beatHit": 0.96,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 47,
+              "perSec": 1.18,
+              "precision": 0.979,
+              "timingMedianMs": 1.9,
+              "downbeatHit": 0.923,
+              "beatHit": 0.96,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 48,
+              "perSec": 1.2,
+              "precision": 0.979,
+              "timingMedianMs": 1.9,
+              "downbeatHit": 0.923,
+              "beatHit": 0.96,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          }
+        },
+        "confusion": {
+          "downbeat→beat": 1,
+          "beat→beat": 12,
+          "beat→free": 1,
+          "downbeat→free": 1,
+          "beat→16th": 1,
+          "beat→downbeat": 11,
+          "downbeat→downbeat": 11,
+          "8th→beat": 11
+        }
+      },
+      {
+        "id": "break",
+        "name": "Electronic · drum break 16–26 s · 128",
+        "bpm": 128.2,
+        "tempoRatio": 1,
+        "labelAccuracy": 1,
+        "downbeatAccuracy": 0.909,
+        "confidence": 0.716,
+        "needsReview": false,
+        "modes": {
+          "legacy": {
+            "easy": {
+              "notes": 40,
+              "perSec": 1,
+              "precision": 0.9,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0,
+              "beatHit": 0.632,
+              "breakPerSec": 1,
+              "outsidePerSec": 1
+            },
+            "normal": {
+              "notes": 54,
+              "perSec": 1.35,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0.7,
+              "beatHit": 0.747,
+              "breakPerSec": 0.7,
+              "outsidePerSec": 1.57
+            },
+            "hard": {
+              "notes": 76,
+              "perSec": 1.9,
+              "precision": 1,
+              "timingMedianMs": 0.8,
+              "downbeatHit": 0.7,
+              "beatHit": 0.747,
+              "breakPerSec": 0.8,
+              "outsidePerSec": 2.27
+            }
+          },
+          "events": {
+            "easy": {
+              "notes": 50,
+              "perSec": 1.25,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0.9,
+              "beatHit": 0.747,
+              "breakPerSec": 0.7,
+              "outsidePerSec": 1.43
+            },
+            "normal": {
+              "notes": 85,
+              "perSec": 2.13,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 1,
+              "beatHit": 0.916,
+              "breakPerSec": 1.3,
+              "outsidePerSec": 2.4
+            },
+            "hard": {
+              "notes": 125,
+              "perSec": 3.13,
+              "precision": 1,
+              "timingMedianMs": 0.8,
+              "downbeatHit": 1,
+              "beatHit": 0.916,
+              "breakPerSec": 1.6,
+              "outsidePerSec": 3.63
+            }
+          }
+        },
+        "confusion": {
+          "downbeat→downbeat": 20,
+          "8th→8th": 63,
+          "beat→beat": 57
+        }
+      },
+      {
+        "id": "change",
+        "name": "Tempo change 100→124 at 20 s",
+        "bpm": 99.8,
+        "tempoRatio": 0.89,
+        "labelAccuracy": 0.993,
+        "downbeatAccuracy": 1,
+        "confidence": 0.706,
+        "needsReview": false,
+        "modes": {
+          "legacy": {
+            "easy": {
+              "notes": 34,
+              "perSec": 0.85,
+              "precision": 1,
+              "timingMedianMs": 0.8,
+              "downbeatHit": 0,
+              "beatHit": 0.613,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 59,
+              "perSec": 1.48,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0.789,
+              "beatHit": 0.802,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 72,
+              "perSec": 1.8,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0.789,
+              "beatHit": 0.802,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          },
+          "events": {
+            "easy": {
+              "notes": 43,
+              "perSec": 1.07,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0.789,
+              "beatHit": 0.631,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 77,
+              "perSec": 1.93,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0.947,
+              "beatHit": 0.874,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 122,
+              "perSec": 3.05,
+              "precision": 1,
+              "timingMedianMs": 0.8,
+              "downbeatHit": 1,
+              "beatHit": 0.91,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          }
+        },
+        "confusion": {
+          "downbeat→downbeat": 19,
+          "8th→8th": 73,
+          "beat→beat": 54,
+          "beat→free": 1
+        }
+      },
+      {
+        "id": "fast",
+        "name": "Fast · four-on-floor · 174",
+        "bpm": 87.1,
+        "tempoRatio": 0.5,
+        "labelAccuracy": 0.185,
+        "downbeatAccuracy": 0,
+        "confidence": 0.719,
+        "needsReview": false,
+        "modes": {
+          "legacy": {
+            "easy": {
+              "notes": 28,
+              "perSec": 0.7,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0,
+              "beatHit": 0.327,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 57,
+              "perSec": 1.43,
+              "precision": 1,
+              "timingMedianMs": 0.6,
+              "downbeatHit": 0,
+              "beatHit": 0.667,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 80,
+              "perSec": 2,
+              "precision": 1,
+              "timingMedianMs": 1,
+              "downbeatHit": 0.31,
+              "beatHit": 0.754,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          },
+          "events": {
+            "easy": {
+              "notes": 42,
+              "perSec": 1.05,
+              "precision": 1,
+              "timingMedianMs": 0.6,
+              "downbeatHit": 0,
+              "beatHit": 0.491,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "normal": {
+              "notes": 70,
+              "perSec": 1.75,
+              "precision": 1,
+              "timingMedianMs": 0.6,
+              "downbeatHit": 0.276,
+              "beatHit": 0.743,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            },
+            "hard": {
+              "notes": 122,
+              "perSec": 3.05,
+              "precision": 1,
+              "timingMedianMs": 0.7,
+              "downbeatHit": 0.966,
+              "beatHit": 0.988,
+              "breakPerSec": null,
+              "outsidePerSec": null
+            }
+          }
+        },
+        "confusion": {
+          "downbeat→free": 1,
+          "8th→16th": 113,
+          "beat→downbeat": 15,
+          "beat→8th": 28,
+          "beat→beat": 42,
+          "downbeat→8th": 28
+        }
+      }
+    ],
+    "checks": {
+      "every chart: objects on a real sound >= 0.95": true,
+      "normal: main beats caught (mean) >= 0.88": true,
+      "easy: downbeats caught (mean) >= 0.6": true
+    }
+  },
+  "groundTruth": []
+}

@@ -1,0 +1,314 @@
+{
+  "when": "2026-11-21T09:38:54.915Z",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+  "sampleRate": 48000,
+  "baseLatency_ms": 10,
+  "outputLatency_ms": 0,
+  "playback": [
+    {
+      "test": "90 BPM, 8 s",
+      "clicks": 11,
+      "expected": 11,
+      "missing": 0,
+      "duplicates": 0,
+      "unmatched": 0,
+      "deviation": {
+        "n": 11,
+        "mean_ms": 0,
+        "median_ms": 0,
+        "maxAbs_ms": 0,
+        "p95Abs_ms": 0
+      },
+      "segments": 1,
+      "audibleLatency_ms": {
+        "mean": 47.29,
+        "trend_ms_per_min": -6.705
+      },
+      "audioVsSystemClock_ppm": 0.6,
+      "positionJitter": {
+        "n": 239,
+        "mean_ms": 0,
+        "median_ms": -0.003,
+        "maxAbs_ms": 0.163,
+        "p95Abs_ms": 0.11
+      }
+    },
+    {
+      "test": "128 BPM, 8 s",
+      "clicks": 16,
+      "expected": 16,
+      "missing": 0,
+      "duplicates": 0,
+      "unmatched": 0,
+      "deviation": {
+        "n": 16,
+        "mean_ms": 0,
+        "median_ms": 0,
+        "maxAbs_ms": 0,
+        "p95Abs_ms": 0
+      },
+      "segments": 1
+    },
+    {
+      "test": "174 BPM, 8 s",
+      "clicks": 21,
+      "expected": 21,
+      "missing": 0,
+      "duplicates": 0,
+      "unmatched": 0,
+      "deviation": {
+        "n": 21,
+        "mean_ms": 0,
+        "median_ms": 0,
+        "maxAbs_ms": 0,
+        "p95Abs_ms": 0
+      },
+      "segments": 1
+    },
+    {
+      "test": "tempo ramp 100→140 BPM + ±15 ms rubato, 12 s",
+      "clicks": 23,
+      "expected": 23,
+      "missing": 0,
+      "duplicates": 0,
+      "unmatched": 0,
+      "deviation": {
+        "n": 23,
+        "mean_ms": 0,
+        "median_ms": 0,
+        "maxAbs_ms": 0,
+        "p95Abs_ms": 0
+      },
+      "segments": 1,
+      "audibleLatency_ms": {
+        "mean": 47.14,
+        "trend_ms_per_min": 7.529
+      },
+      "audioVsSystemClock_ppm": -2.7,
+      "positionJitter": {
+        "n": 113,
+        "mean_ms": 0,
+        "median_ms": -0.005,
+        "maxAbs_ms": 0.152,
+        "p95Abs_ms": 0.107
+      }
+    },
+    {
+      "test": "pause/resume ×2",
+      "clicks": 19,
+      "expected": 19,
+      "missing": 0,
+      "duplicates": 0,
+      "unmatched": 0,
+      "deviation": {
+        "n": 19,
+        "mean_ms": 0.001,
+        "median_ms": 0,
+        "maxAbs_ms": 0.004,
+        "p95Abs_ms": 0.004
+      },
+      "segments": 3
+    },
+    {
+      "test": "long file (5 min): seek to 4:50, back to 0:10, to 2:30",
+      "clicks": 17,
+      "expected": 14,
+      "missing": 0,
+      "duplicates": 0,
+      "unmatched": 0,
+      "deviation": {
+        "n": 17,
+        "mean_ms": 0,
+        "median_ms": 0,
+        "maxAbs_ms": 0,
+        "p95Abs_ms": 0
+      },
+      "segments": 3
+    },
+    {
+      "test": "restart ×3 (consecutive playthroughs)",
+      "clicks": 21,
+      "expected": 7,
+      "missing": 0,
+      "duplicates": 0,
+      "unmatched": 0,
+      "deviation": {
+        "n": 21,
+        "mean_ms": 0,
+        "median_ms": 0,
+        "maxAbs_ms": 0,
+        "p95Abs_ms": 0
+      },
+      "segments": 3
+    },
+    {
+      "test": "continuous 60 s (drift)",
+      "clicks": 120,
+      "expected": 120,
+      "missing": 0,
+      "duplicates": 0,
+      "unmatched": 0,
+      "deviation": {
+        "n": 120,
+        "mean_ms": 0,
+        "median_ms": 0,
+        "maxAbs_ms": 0,
+        "p95Abs_ms": 0
+      },
+      "segments": 1,
+      "audibleLatency_ms": {
+        "mean": 47.44,
+        "trend_ms_per_min": 0.691
+      },
+      "audioVsSystemClock_ppm": 0.5,
+      "positionJitter": {
+        "n": 117,
+        "mean_ms": 0,
+        "median_ms": -0.003,
+        "maxAbs_ms": 0.143,
+        "p95Abs_ms": 0.103
+      }
+    }
+  ],
+  "beatDetection": [
+    {
+      "song": "90 BPM steady",
+      "trueBpm": 90,
+      "detectedBpm": 90.1,
+      "F": 0.956,
+      "F_anyMetricalLevel": 0.956,
+      "timing": {
+        "n": 43,
+        "mean_ms": -0.6,
+        "median_ms": -0.59,
+        "maxAbs_ms": 1.678,
+        "p95Abs_ms": 1.406
+      }
+    },
+    {
+      "song": "128 BPM steady",
+      "trueBpm": 128,
+      "detectedBpm": 128.2,
+      "F": 0.992,
+      "F_anyMetricalLevel": 0.992,
+      "timing": {
+        "n": 63,
+        "mean_ms": -0.87,
+        "median_ms": -0.734,
+        "maxAbs_ms": 2.285,
+        "p95Abs_ms": 1.976
+      }
+    },
+    {
+      "song": "174 BPM steady",
+      "trueBpm": 174,
+      "detectedBpm": 173.3,
+      "F": 0.988,
+      "F_anyMetricalLevel": 0.988,
+      "timing": {
+        "n": 85,
+        "mean_ms": -0.703,
+        "median_ms": -0.59,
+        "maxAbs_ms": 2.253,
+        "p95Abs_ms": 1.966
+      }
+    },
+    {
+      "song": "ramp 100→130 BPM",
+      "trueBpm": 114.9,
+      "detectedBpm": 124.9,
+      "F": 0.993,
+      "F_anyMetricalLevel": 0.993,
+      "timing": {
+        "n": 76,
+        "mean_ms": -0.718,
+        "median_ms": -0.571,
+        "maxAbs_ms": 2.248,
+        "p95Abs_ms": 2.009
+      }
+    },
+    {
+      "song": "120 BPM humanised ±12 ms",
+      "trueBpm": 120,
+      "detectedBpm": 119.9,
+      "F": 0.992,
+      "F_anyMetricalLevel": 0.992,
+      "timing": {
+        "n": 59,
+        "mean_ms": -0.837,
+        "median_ms": -0.699,
+        "maxAbs_ms": 2.151,
+        "p95Abs_ms": 1.856
+      }
+    },
+    {
+      "song": "rubato 110±8 BPM (10 s cycle)",
+      "trueBpm": 110.1,
+      "detectedBpm": 115.7,
+      "F": 0.986,
+      "F_anyMetricalLevel": 0.986,
+      "timing": {
+        "n": 72,
+        "mean_ms": -0.702,
+        "median_ms": -0.68,
+        "maxAbs_ms": 1.812,
+        "p95Abs_ms": 1.706
+      }
+    }
+  ],
+  "game": {
+    "frameRates": [
+      {
+        "label": "native",
+        "fps": 6.7,
+        "clockJitterRms_ms": 0.062,
+        "clockJitterMax_ms": 0.173,
+        "beatLatenessMean_ms": 474.12,
+        "beatLatenessMax_ms": 932.29,
+        "frameGap_ms": 16.6
+      },
+      {
+        "label": "~30 fps (burn 30 ms)",
+        "fps": 29.9,
+        "clockJitterRms_ms": 0.131,
+        "clockJitterMax_ms": 0.39,
+        "beatLatenessMean_ms": 16.99,
+        "beatLatenessMax_ms": 32.15,
+        "frameGap_ms": 32.25
+      },
+      {
+        "label": "~20 fps (burn 48 ms)",
+        "fps": 19.5,
+        "clockJitterRms_ms": 0.124,
+        "clockJitterMax_ms": 0.374,
+        "beatLatenessMean_ms": 25.49,
+        "beatLatenessMax_ms": 48.22,
+        "frameGap_ms": 34
+      }
+    ],
+    "background": {
+      "stateWhenHidden": "pause",
+      "frozenWhileHidden_ms": 0,
+      "firstPosAfterResume_minus_paused_ms": 0,
+      "largestBackwardStep_ms": 0,
+      "hiddenDescriptorRestored": true
+    },
+    "offsets": {
+      "inputOffset50_shiftsInput_ms": 50,
+      "visualOffset30_shiftsVisual_ms": 30,
+      "visualOffset_leavesInput_ms": 0
+    },
+    "seek": {
+      "target": 31,
+      "elapsed_s": 0.41,
+      "position": 31.301,
+      "error_vs_target_plus_elapsed_ms": -108.9,
+      "notesBehindSkipped": 87
+    }
+  },
+  "seconds": 216,
+  "runner": {
+    "headless": false,
+    "browser": "chromium 156.0.8078.4"
+  }
+}

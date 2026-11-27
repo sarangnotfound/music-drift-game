@@ -1,0 +1,2180 @@
+{
+ "when": "2026-11-23T08:48:29.414Z",
+ "rows": [
+  {
+   "id": "16nZ6K7sim4",
+   "title": "Don Miguelo - Y Que Fue?",
+   "min": 2.73,
+   "bpm": 132.9,
+   "beats": 362,
+   "attacks": 940,
+   "attacksPerSec": 5.74,
+   "beatsWithAttack": 0.351,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 175,
+      "perSec": 1.07,
+      "onAttack": 0.383,
+      "randomBaseline": 0.314,
+      "lift": 0.1,
+      "attackCoverage": 0.077,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 108
+     },
+     "normal": {
+      "notes": 342,
+      "perSec": 2.09,
+      "onAttack": 0.395,
+      "randomBaseline": 0.313,
+      "lift": 0.119,
+      "attackCoverage": 0.153,
+      "offbeat": 60,
+      "beatNotesWithoutAttack": 173
+     },
+     "hard": {
+      "notes": 605,
+      "perSec": 3.69,
+      "onAttack": 0.375,
+      "randomBaseline": 0.311,
+      "lift": 0.094,
+      "attackCoverage": 0.256,
+      "offbeat": 299,
+      "beatNotesWithoutAttack": 197
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 206,
+      "perSec": 1.26,
+      "onAttack": 0.335,
+      "randomBaseline": 0.33,
+      "lift": 0.007,
+      "attackCoverage": 0.079,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 137
+     },
+     "normal": {
+      "notes": 404,
+      "perSec": 2.47,
+      "onAttack": 0.371,
+      "randomBaseline": 0.312,
+      "lift": 0.086,
+      "attackCoverage": 0.166,
+      "offbeat": 218,
+      "beatNotesWithoutAttack": 130
+     },
+     "hard": {
+      "notes": 552,
+      "perSec": 3.37,
+      "onAttack": 0.373,
+      "randomBaseline": 0.308,
+      "lift": 0.094,
+      "attackCoverage": 0.235,
+      "offbeat": 310,
+      "beatNotesWithoutAttack": 158
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.595,
+    "beatSupport": 0.756,
+    "beatLift": 0.64,
+    "gridFit": 0.995,
+    "gridLift": 0.979,
+    "tempo": 0.204,
+    "downbeat": 0.1,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "5qLuDY7ORTU",
+   "title": "chad",
+   "min": 1.55,
+   "bpm": 127.2,
+   "beats": 197,
+   "attacks": 582,
+   "attacksPerSec": 6.25,
+   "beatsWithAttack": 0.365,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 93,
+      "perSec": 1,
+      "onAttack": 0.398,
+      "randomBaseline": 0.409,
+      "lift": -0.018,
+      "attackCoverage": 0.065,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 56
+     },
+     "normal": {
+      "notes": 176,
+      "perSec": 1.89,
+      "onAttack": 0.261,
+      "randomBaseline": 0.358,
+      "lift": -0.15,
+      "attackCoverage": 0.089,
+      "offbeat": 31,
+      "beatNotesWithoutAttack": 102
+     },
+     "hard": {
+      "notes": 281,
+      "perSec": 3.02,
+      "onAttack": 0.214,
+      "randomBaseline": 0.32,
+      "lift": -0.157,
+      "attackCoverage": 0.107,
+      "offbeat": 152,
+      "beatNotesWithoutAttack": 83
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 100,
+      "perSec": 1.07,
+      "onAttack": 0.31,
+      "randomBaseline": 0.4,
+      "lift": -0.15,
+      "attackCoverage": 0.057,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 69
+     },
+     "normal": {
+      "notes": 180,
+      "perSec": 1.93,
+      "onAttack": 0.25,
+      "randomBaseline": 0.361,
+      "lift": -0.174,
+      "attackCoverage": 0.082,
+      "offbeat": 64,
+      "beatNotesWithoutAttack": 76
+     },
+     "hard": {
+      "notes": 248,
+      "perSec": 2.66,
+      "onAttack": 0.226,
+      "randomBaseline": 0.331,
+      "lift": -0.157,
+      "attackCoverage": 0.101,
+      "offbeat": 117,
+      "beatNotesWithoutAttack": 92
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.563,
+    "beatSupport": 0.751,
+    "beatLift": 0.605,
+    "gridFit": 0.99,
+    "gridLift": 0.96,
+    "tempo": 0.082,
+    "downbeat": 0.138,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "5up84k3e6-4",
+   "title": "HYPOTHETICAL! (Super Slowed + Reverb)",
+   "min": 2.26,
+   "bpm": 128.1,
+   "beats": 284,
+   "attacks": 734,
+   "attacksPerSec": 5.41,
+   "beatsWithAttack": 0.289,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 125,
+      "perSec": 0.92,
+      "onAttack": 0.32,
+      "randomBaseline": 0.256,
+      "lift": 0.086,
+      "attackCoverage": 0.069,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 85
+     },
+     "normal": {
+      "notes": 196,
+      "perSec": 1.44,
+      "onAttack": 0.347,
+      "randomBaseline": 0.27,
+      "lift": 0.105,
+      "attackCoverage": 0.11,
+      "offbeat": 38,
+      "beatNotesWithoutAttack": 104
+     },
+     "hard": {
+      "notes": 257,
+      "perSec": 1.89,
+      "onAttack": 0.35,
+      "randomBaseline": 0.272,
+      "lift": 0.107,
+      "attackCoverage": 0.143,
+      "offbeat": 84,
+      "beatNotesWithoutAttack": 114
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 113,
+      "perSec": 0.83,
+      "onAttack": 0.372,
+      "randomBaseline": 0.248,
+      "lift": 0.165,
+      "attackCoverage": 0.072,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 71
+     },
+     "normal": {
+      "notes": 181,
+      "perSec": 1.33,
+      "onAttack": 0.37,
+      "randomBaseline": 0.26,
+      "lift": 0.149,
+      "attackCoverage": 0.114,
+      "offbeat": 47,
+      "beatNotesWithoutAttack": 86
+     },
+     "hard": {
+      "notes": 265,
+      "perSec": 1.95,
+      "onAttack": 0.362,
+      "randomBaseline": 0.268,
+      "lift": 0.129,
+      "attackCoverage": 0.155,
+      "offbeat": 127,
+      "beatNotesWithoutAttack": 87
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.416,
+    "beatSupport": 0.572,
+    "beatLift": 0.439,
+    "gridFit": 0.839,
+    "gridLift": 0.61,
+    "tempo": 0.237,
+    "downbeat": 0.144,
+    "needsReview": true,
+    "reason": "rhythm grid fits the sounds poorly"
+   }
+  },
+  {
+   "id": "9Jjz_AzC6IA",
+   "title": "Farebi",
+   "min": 3.91,
+   "bpm": 90,
+   "beats": 355,
+   "attacks": 1203,
+   "attacksPerSec": 5.13,
+   "beatsWithAttack": 0.344,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 168,
+      "perSec": 0.72,
+      "onAttack": 0.333,
+      "randomBaseline": 0.232,
+      "lift": 0.132,
+      "attackCoverage": 0.056,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 112
+     },
+     "normal": {
+      "notes": 376,
+      "perSec": 1.6,
+      "onAttack": 0.386,
+      "randomBaseline": 0.25,
+      "lift": 0.181,
+      "attackCoverage": 0.145,
+      "offbeat": 91,
+      "beatNotesWithoutAttack": 179
+     },
+     "hard": {
+      "notes": 433,
+      "perSec": 1.85,
+      "onAttack": 0.367,
+      "randomBaseline": 0.254,
+      "lift": 0.152,
+      "attackCoverage": 0.159,
+      "offbeat": 173,
+      "beatNotesWithoutAttack": 162
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 166,
+      "perSec": 0.71,
+      "onAttack": 0.41,
+      "randomBaseline": 0.235,
+      "lift": 0.228,
+      "attackCoverage": 0.065,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 98
+     },
+     "normal": {
+      "notes": 316,
+      "perSec": 1.35,
+      "onAttack": 0.405,
+      "randomBaseline": 0.256,
+      "lift": 0.2,
+      "attackCoverage": 0.122,
+      "offbeat": 108,
+      "beatNotesWithoutAttack": 118
+     },
+     "hard": {
+      "notes": 499,
+      "perSec": 2.13,
+      "onAttack": 0.379,
+      "randomBaseline": 0.261,
+      "lift": 0.16,
+      "attackCoverage": 0.179,
+      "offbeat": 275,
+      "beatNotesWithoutAttack": 127
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.549,
+    "beatSupport": 0.717,
+    "beatLift": 0.622,
+    "gridFit": 0.874,
+    "gridLift": 0.781,
+    "tempo": 0.312,
+    "downbeat": 0.127,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "dvgZkm1xWPE",
+   "title": "Coldplay - Viva La Vida (Official Video)",
+   "min": 4.04,
+   "bpm": 138.2,
+   "beats": 556,
+   "attacks": 1056,
+   "attacksPerSec": 4.36,
+   "beatsWithAttack": 0.405,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 253,
+      "perSec": 1.04,
+      "onAttack": 0.411,
+      "randomBaseline": 0.249,
+      "lift": 0.216,
+      "attackCoverage": 0.109,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 149
+     },
+     "normal": {
+      "notes": 435,
+      "perSec": 1.8,
+      "onAttack": 0.441,
+      "randomBaseline": 0.228,
+      "lift": 0.277,
+      "attackCoverage": 0.199,
+      "offbeat": 25,
+      "beatNotesWithoutAttack": 230
+     },
+     "hard": {
+      "notes": 524,
+      "perSec": 2.16,
+      "onAttack": 0.412,
+      "randomBaseline": 0.231,
+      "lift": 0.236,
+      "attackCoverage": 0.222,
+      "offbeat": 108,
+      "beatNotesWithoutAttack": 235
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 242,
+      "perSec": 1,
+      "onAttack": 0.479,
+      "randomBaseline": 0.248,
+      "lift": 0.308,
+      "attackCoverage": 0.12,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 126
+     },
+     "normal": {
+      "notes": 426,
+      "perSec": 1.76,
+      "onAttack": 0.432,
+      "randomBaseline": 0.23,
+      "lift": 0.262,
+      "attackCoverage": 0.191,
+      "offbeat": 87,
+      "beatNotesWithoutAttack": 188
+     },
+     "hard": {
+      "notes": 528,
+      "perSec": 2.18,
+      "onAttack": 0.409,
+      "randomBaseline": 0.235,
+      "lift": 0.228,
+      "attackCoverage": 0.221,
+      "offbeat": 173,
+      "beatNotesWithoutAttack": 201
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.586,
+    "beatSupport": 0.754,
+    "beatLift": 0.684,
+    "gridFit": 0.915,
+    "gridLift": 0.762,
+    "tempo": 0.442,
+    "downbeat": 0.12,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "g_V6wqBlADw",
+   "title": "SexyBack",
+   "min": 4.05,
+   "bpm": 117.1,
+   "beats": 473,
+   "attacks": 1082,
+   "attacksPerSec": 4.46,
+   "beatsWithAttack": 0.548,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 228,
+      "perSec": 0.94,
+      "onAttack": 0.583,
+      "randomBaseline": 0.215,
+      "lift": 0.469,
+      "attackCoverage": 0.126,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 95
+     },
+     "normal": {
+      "notes": 457,
+      "perSec": 1.88,
+      "onAttack": 0.573,
+      "randomBaseline": 0.243,
+      "lift": 0.436,
+      "attackCoverage": 0.247,
+      "offbeat": 101,
+      "beatNotesWithoutAttack": 154
+     },
+     "hard": {
+      "notes": 572,
+      "perSec": 2.36,
+      "onAttack": 0.503,
+      "randomBaseline": 0.241,
+      "lift": 0.346,
+      "attackCoverage": 0.271,
+      "offbeat": 229,
+      "beatNotesWithoutAttack": 151
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 228,
+      "perSec": 0.94,
+      "onAttack": 0.588,
+      "randomBaseline": 0.215,
+      "lift": 0.475,
+      "attackCoverage": 0.128,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 94
+     },
+     "normal": {
+      "notes": 486,
+      "perSec": 2,
+      "onAttack": 0.494,
+      "randomBaseline": 0.243,
+      "lift": 0.332,
+      "attackCoverage": 0.227,
+      "offbeat": 194,
+      "beatNotesWithoutAttack": 122
+     },
+     "hard": {
+      "notes": 640,
+      "perSec": 2.64,
+      "onAttack": 0.463,
+      "randomBaseline": 0.247,
+      "lift": 0.286,
+      "attackCoverage": 0.279,
+      "offbeat": 316,
+      "beatNotesWithoutAttack": 137
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.64,
+    "beatSupport": 0.725,
+    "beatLift": 0.634,
+    "gridFit": 0.995,
+    "gridLift": 0.983,
+    "tempo": 0.49,
+    "downbeat": 0.12,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "j6tviodXrNY",
+   "title": "CRUSH x BURNT RICE",
+   "min": 3.64,
+   "bpm": 158.6,
+   "beats": 564,
+   "attacks": 899,
+   "attacksPerSec": 4.11,
+   "beatsWithAttack": 0.316,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 273,
+      "perSec": 1.25,
+      "onAttack": 0.341,
+      "randomBaseline": 0.231,
+      "lift": 0.143,
+      "attackCoverage": 0.112,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 180
+     },
+     "normal": {
+      "notes": 431,
+      "perSec": 1.97,
+      "onAttack": 0.385,
+      "randomBaseline": 0.227,
+      "lift": 0.204,
+      "attackCoverage": 0.199,
+      "offbeat": 16,
+      "beatNotesWithoutAttack": 257
+     },
+     "hard": {
+      "notes": 588,
+      "perSec": 2.69,
+      "onAttack": 0.393,
+      "randomBaseline": 0.218,
+      "lift": 0.224,
+      "attackCoverage": 0.277,
+      "offbeat": 212,
+      "beatNotesWithoutAttack": 236
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 243,
+      "perSec": 1.11,
+      "onAttack": 0.44,
+      "randomBaseline": 0.226,
+      "lift": 0.277,
+      "attackCoverage": 0.128,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 136
+     },
+     "normal": {
+      "notes": 402,
+      "perSec": 1.84,
+      "onAttack": 0.413,
+      "randomBaseline": 0.224,
+      "lift": 0.244,
+      "attackCoverage": 0.201,
+      "offbeat": 70,
+      "beatNotesWithoutAttack": 201
+     },
+     "hard": {
+      "notes": 587,
+      "perSec": 2.68,
+      "onAttack": 0.39,
+      "randomBaseline": 0.218,
+      "lift": 0.22,
+      "attackCoverage": 0.279,
+      "offbeat": 240,
+      "beatNotesWithoutAttack": 214
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.564,
+    "beatSupport": 0.685,
+    "beatLift": 0.572,
+    "gridFit": 0.984,
+    "gridLift": 0.944,
+    "tempo": 0.207,
+    "downbeat": 0.14,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "JaNN2D54Dow",
+   "title": "Dekhte Dekhte (From \"Batti Gul Meter Chalu\")",
+   "min": 4.27,
+   "bpm": 105.2,
+   "beats": 448,
+   "attacks": 1033,
+   "attacksPerSec": 4.03,
+   "beatsWithAttack": 0.35,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 217,
+      "perSec": 0.85,
+      "onAttack": 0.382,
+      "randomBaseline": 0.235,
+      "lift": 0.193,
+      "attackCoverage": 0.083,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 134
+     },
+     "normal": {
+      "notes": 423,
+      "perSec": 1.65,
+      "onAttack": 0.404,
+      "randomBaseline": 0.229,
+      "lift": 0.227,
+      "attackCoverage": 0.172,
+      "offbeat": 70,
+      "beatNotesWithoutAttack": 208
+     },
+     "hard": {
+      "notes": 517,
+      "perSec": 2.02,
+      "onAttack": 0.4,
+      "randomBaseline": 0.224,
+      "lift": 0.227,
+      "attackCoverage": 0.207,
+      "offbeat": 271,
+      "beatNotesWithoutAttack": 158
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 232,
+      "perSec": 0.91,
+      "onAttack": 0.466,
+      "randomBaseline": 0.233,
+      "lift": 0.303,
+      "attackCoverage": 0.111,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 124
+     },
+     "normal": {
+      "notes": 414,
+      "perSec": 1.62,
+      "onAttack": 0.408,
+      "randomBaseline": 0.232,
+      "lift": 0.23,
+      "attackCoverage": 0.171,
+      "offbeat": 123,
+      "beatNotesWithoutAttack": 169
+     },
+     "hard": {
+      "notes": 692,
+      "perSec": 2.7,
+      "onAttack": 0.421,
+      "randomBaseline": 0.237,
+      "lift": 0.241,
+      "attackCoverage": 0.294,
+      "offbeat": 367,
+      "beatNotesWithoutAttack": 190
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.618,
+    "beatSupport": 0.82,
+    "beatLift": 0.741,
+    "gridFit": 0.926,
+    "gridLift": 0.854,
+    "tempo": 0.312,
+    "downbeat": 0.126,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "jNQXAC9IVRw",
+   "title": "Me at the zoo",
+   "min": 0.32,
+   "bpm": 115.2,
+   "beats": 37,
+   "attacks": 108,
+   "attacksPerSec": 5.67,
+   "beatsWithAttack": 0.432,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 18,
+      "perSec": 0.94,
+      "onAttack": 0.556,
+      "randomBaseline": 0.222,
+      "lift": 0.429,
+      "attackCoverage": 0.093,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 8
+     },
+     "normal": {
+      "notes": 35,
+      "perSec": 1.84,
+      "onAttack": 0.371,
+      "randomBaseline": 0.286,
+      "lift": 0.12,
+      "attackCoverage": 0.12,
+      "offbeat": 6,
+      "beatNotesWithoutAttack": 19
+     },
+     "hard": {
+      "notes": 45,
+      "perSec": 2.36,
+      "onAttack": 0.311,
+      "randomBaseline": 0.289,
+      "lift": 0.031,
+      "attackCoverage": 0.139,
+      "offbeat": 19,
+      "beatNotesWithoutAttack": 18
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 16,
+      "perSec": 0.84,
+      "onAttack": 0.375,
+      "randomBaseline": 0.25,
+      "lift": 0.167,
+      "attackCoverage": 0.056,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 10
+     },
+     "normal": {
+      "notes": 25,
+      "perSec": 1.31,
+      "onAttack": 0.32,
+      "randomBaseline": 0.28,
+      "lift": 0.056,
+      "attackCoverage": 0.083,
+      "offbeat": 8,
+      "beatNotesWithoutAttack": 11
+     },
+     "hard": {
+      "notes": 50,
+      "perSec": 2.62,
+      "onAttack": 0.28,
+      "randomBaseline": 0.28,
+      "lift": 0,
+      "attackCoverage": 0.139,
+      "offbeat": 33,
+      "beatNotesWithoutAttack": 11
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.258,
+    "beatSupport": 0.514,
+    "beatLift": 0.25,
+    "gridFit": 0.742,
+    "gridLift": 0.43,
+    "tempo": 0.025,
+    "downbeat": 0.165,
+    "needsReview": true,
+    "reason": "few beats line up with audible hits"
+   }
+  },
+  {
+   "id": "lSLXS0bjSCs",
+   "title": "The Night Begins to Shine",
+   "min": 3.51,
+   "bpm": 129.8,
+   "beats": 456,
+   "attacks": 1218,
+   "attacksPerSec": 5.79,
+   "beatsWithAttack": 0.346,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 223,
+      "perSec": 1.06,
+      "onAttack": 0.363,
+      "randomBaseline": 0.256,
+      "lift": 0.145,
+      "attackCoverage": 0.071,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 142
+     },
+     "normal": {
+      "notes": 413,
+      "perSec": 1.96,
+      "onAttack": 0.37,
+      "randomBaseline": 0.305,
+      "lift": 0.094,
+      "attackCoverage": 0.135,
+      "offbeat": 3,
+      "beatNotesWithoutAttack": 258
+     },
+     "hard": {
+      "notes": 486,
+      "perSec": 2.31,
+      "onAttack": 0.36,
+      "randomBaseline": 0.296,
+      "lift": 0.091,
+      "attackCoverage": 0.156,
+      "offbeat": 89,
+      "beatNotesWithoutAttack": 249
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 249,
+      "perSec": 1.18,
+      "onAttack": 0.398,
+      "randomBaseline": 0.265,
+      "lift": 0.18,
+      "attackCoverage": 0.085,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 150
+     },
+     "normal": {
+      "notes": 475,
+      "perSec": 2.26,
+      "onAttack": 0.375,
+      "randomBaseline": 0.297,
+      "lift": 0.111,
+      "attackCoverage": 0.157,
+      "offbeat": 106,
+      "beatNotesWithoutAttack": 230
+     },
+     "hard": {
+      "notes": 575,
+      "perSec": 2.73,
+      "onAttack": 0.365,
+      "randomBaseline": 0.29,
+      "lift": 0.105,
+      "attackCoverage": 0.187,
+      "offbeat": 195,
+      "beatNotesWithoutAttack": 239
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.68,
+    "beatSupport": 0.864,
+    "beatLift": 0.813,
+    "gridFit": 0.986,
+    "gridLift": 0.943,
+    "tempo": 0.397,
+    "downbeat": 0.082,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "mJhFO9WDPJ8",
+   "title": "Bewafah",
+   "min": 3.44,
+   "bpm": 137.1,
+   "beats": 469,
+   "attacks": 930,
+   "attacksPerSec": 4.51,
+   "beatsWithAttack": 0.279,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 228,
+      "perSec": 1.11,
+      "onAttack": 0.303,
+      "randomBaseline": 0.263,
+      "lift": 0.054,
+      "attackCoverage": 0.08,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 159
+     },
+     "normal": {
+      "notes": 396,
+      "perSec": 1.92,
+      "onAttack": 0.288,
+      "randomBaseline": 0.27,
+      "lift": 0.024,
+      "attackCoverage": 0.131,
+      "offbeat": 159,
+      "beatNotesWithoutAttack": 174
+     },
+     "hard": {
+      "notes": 712,
+      "perSec": 3.45,
+      "onAttack": 0.295,
+      "randomBaseline": 0.251,
+      "lift": 0.058,
+      "attackCoverage": 0.242,
+      "offbeat": 365,
+      "beatNotesWithoutAttack": 247
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 174,
+      "perSec": 0.84,
+      "onAttack": 0.259,
+      "randomBaseline": 0.259,
+      "lift": 0,
+      "attackCoverage": 0.049,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 129
+     },
+     "normal": {
+      "notes": 418,
+      "perSec": 2.03,
+      "onAttack": 0.321,
+      "randomBaseline": 0.261,
+      "lift": 0.081,
+      "attackCoverage": 0.155,
+      "offbeat": 259,
+      "beatNotesWithoutAttack": 114
+     },
+     "hard": {
+      "notes": 534,
+      "perSec": 2.59,
+      "onAttack": 0.305,
+      "randomBaseline": 0.262,
+      "lift": 0.058,
+      "attackCoverage": 0.191,
+      "offbeat": 344,
+      "beatNotesWithoutAttack": 139
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.407,
+    "beatSupport": 0.41,
+    "beatLift": 0.227,
+    "gridFit": 0.947,
+    "gridLift": 0.734,
+    "tempo": 0.445,
+    "downbeat": 0.195,
+    "needsReview": true,
+    "reason": "few beats line up with audible hits"
+   }
+  },
+  {
+   "id": "nyuo9-OjNNg",
+   "title": "I Wanna Be Yours",
+   "min": 3.07,
+   "bpm": 135.4,
+   "beats": 415,
+   "attacks": 928,
+   "attacksPerSec": 5.04,
+   "beatsWithAttack": 0.366,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 190,
+      "perSec": 1.03,
+      "onAttack": 0.395,
+      "randomBaseline": 0.263,
+      "lift": 0.179,
+      "attackCoverage": 0.087,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 115
+     },
+     "normal": {
+      "notes": 300,
+      "perSec": 1.63,
+      "onAttack": 0.43,
+      "randomBaseline": 0.253,
+      "lift": 0.237,
+      "attackCoverage": 0.155,
+      "offbeat": 8,
+      "beatNotesWithoutAttack": 167
+     },
+     "hard": {
+      "notes": 322,
+      "perSec": 1.75,
+      "onAttack": 0.404,
+      "randomBaseline": 0.245,
+      "lift": 0.21,
+      "attackCoverage": 0.156,
+      "offbeat": 35,
+      "beatNotesWithoutAttack": 168
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 180,
+      "perSec": 0.98,
+      "onAttack": 0.422,
+      "randomBaseline": 0.261,
+      "lift": 0.218,
+      "attackCoverage": 0.094,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 104
+     },
+     "normal": {
+      "notes": 244,
+      "perSec": 1.33,
+      "onAttack": 0.393,
+      "randomBaseline": 0.262,
+      "lift": 0.178,
+      "attackCoverage": 0.115,
+      "offbeat": 19,
+      "beatNotesWithoutAttack": 134
+     },
+     "hard": {
+      "notes": 273,
+      "perSec": 1.48,
+      "onAttack": 0.385,
+      "randomBaseline": 0.264,
+      "lift": 0.164,
+      "attackCoverage": 0.128,
+      "offbeat": 44,
+      "beatNotesWithoutAttack": 136
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.6,
+    "beatSupport": 0.611,
+    "beatLift": 0.541,
+    "gridFit": 0.962,
+    "gridLift": 0.895,
+    "tempo": 0.632,
+    "downbeat": 0.134,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "OI-cHhUuWbk",
+   "title": "crush",
+   "min": 2.44,
+   "bpm": 75.5,
+   "beats": 183,
+   "attacks": 626,
+   "attacksPerSec": 4.28,
+   "beatsWithAttack": 0.355,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 90,
+      "perSec": 0.62,
+      "onAttack": 0.3,
+      "randomBaseline": 0.178,
+      "lift": 0.149,
+      "attackCoverage": 0.048,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 63
+     },
+     "normal": {
+      "notes": 166,
+      "perSec": 1.14,
+      "onAttack": 0.464,
+      "randomBaseline": 0.169,
+      "lift": 0.355,
+      "attackCoverage": 0.137,
+      "offbeat": 28,
+      "beatNotesWithoutAttack": 76
+     },
+     "hard": {
+      "notes": 219,
+      "perSec": 1.5,
+      "onAttack": 0.47,
+      "randomBaseline": 0.201,
+      "lift": 0.337,
+      "attackCoverage": 0.181,
+      "offbeat": 84,
+      "beatNotesWithoutAttack": 74
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 78,
+      "perSec": 0.53,
+      "onAttack": 0.487,
+      "randomBaseline": 0.167,
+      "lift": 0.385,
+      "attackCoverage": 0.069,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 40
+     },
+     "normal": {
+      "notes": 141,
+      "perSec": 0.96,
+      "onAttack": 0.546,
+      "randomBaseline": 0.163,
+      "lift": 0.458,
+      "attackCoverage": 0.137,
+      "offbeat": 37,
+      "beatNotesWithoutAttack": 49
+     },
+     "hard": {
+      "notes": 228,
+      "perSec": 1.56,
+      "onAttack": 0.482,
+      "randomBaseline": 0.202,
+      "lift": 0.352,
+      "attackCoverage": 0.198,
+      "offbeat": 112,
+      "beatNotesWithoutAttack": 59
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.477,
+    "beatSupport": 0.639,
+    "beatLift": 0.553,
+    "gridFit": 0.752,
+    "gridLift": 0.617,
+    "tempo": 0.244,
+    "downbeat": 0.23,
+    "needsReview": true,
+    "reason": "rhythm grid fits the sounds poorly"
+   }
+  },
+  {
+   "id": "P4UnrmPFPA4",
+   "title": "Naal Nachna (From \"Dhurandhar\")",
+   "min": 2.59,
+   "bpm": 139.9,
+   "beats": 361,
+   "attacks": 767,
+   "attacksPerSec": 4.94,
+   "beatsWithAttack": 0.357,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 163,
+      "perSec": 1.05,
+      "onAttack": 0.442,
+      "randomBaseline": 0.252,
+      "lift": 0.254,
+      "attackCoverage": 0.107,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 91
+     },
+     "normal": {
+      "notes": 291,
+      "perSec": 1.88,
+      "onAttack": 0.395,
+      "randomBaseline": 0.258,
+      "lift": 0.185,
+      "attackCoverage": 0.168,
+      "offbeat": 17,
+      "beatNotesWithoutAttack": 164
+     },
+     "hard": {
+      "notes": 419,
+      "perSec": 2.7,
+      "onAttack": 0.389,
+      "randomBaseline": 0.248,
+      "lift": 0.187,
+      "attackCoverage": 0.229,
+      "offbeat": 199,
+      "beatNotesWithoutAttack": 136
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 176,
+      "perSec": 1.13,
+      "onAttack": 0.438,
+      "randomBaseline": 0.244,
+      "lift": 0.256,
+      "attackCoverage": 0.112,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 99
+     },
+     "normal": {
+      "notes": 352,
+      "perSec": 2.27,
+      "onAttack": 0.429,
+      "randomBaseline": 0.239,
+      "lift": 0.25,
+      "attackCoverage": 0.215,
+      "offbeat": 132,
+      "beatNotesWithoutAttack": 125
+     },
+     "hard": {
+      "notes": 471,
+      "perSec": 3.04,
+      "onAttack": 0.423,
+      "randomBaseline": 0.242,
+      "lift": 0.238,
+      "attackCoverage": 0.284,
+      "offbeat": 234,
+      "beatNotesWithoutAttack": 142
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.596,
+    "beatSupport": 0.795,
+    "beatLift": 0.695,
+    "gridFit": 0.97,
+    "gridLift": 0.913,
+    "tempo": 0.03,
+    "downbeat": 0.265,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "r7zTKRonHXM",
+   "title": "Closer",
+   "min": 4.09,
+   "bpm": 95.1,
+   "beats": 391,
+   "attacks": 1083,
+   "attacksPerSec": 4.41,
+   "beatsWithAttack": 0.338,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 182,
+      "perSec": 0.74,
+      "onAttack": 0.319,
+      "randomBaseline": 0.264,
+      "lift": 0.075,
+      "attackCoverage": 0.056,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 124
+     },
+     "normal": {
+      "notes": 365,
+      "perSec": 1.49,
+      "onAttack": 0.408,
+      "randomBaseline": 0.252,
+      "lift": 0.209,
+      "attackCoverage": 0.144,
+      "offbeat": 82,
+      "beatNotesWithoutAttack": 171
+     },
+     "hard": {
+      "notes": 412,
+      "perSec": 1.68,
+      "onAttack": 0.403,
+      "randomBaseline": 0.252,
+      "lift": 0.201,
+      "attackCoverage": 0.162,
+      "offbeat": 130,
+      "beatNotesWithoutAttack": 170
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 172,
+      "perSec": 0.7,
+      "onAttack": 0.453,
+      "randomBaseline": 0.267,
+      "lift": 0.254,
+      "attackCoverage": 0.075,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 94
+     },
+     "normal": {
+      "notes": 327,
+      "perSec": 1.33,
+      "onAttack": 0.456,
+      "randomBaseline": 0.251,
+      "lift": 0.273,
+      "attackCoverage": 0.143,
+      "offbeat": 94,
+      "beatNotesWithoutAttack": 129
+     },
+     "hard": {
+      "notes": 486,
+      "perSec": 1.98,
+      "onAttack": 0.393,
+      "randomBaseline": 0.245,
+      "lift": 0.196,
+      "attackCoverage": 0.184,
+      "offbeat": 223,
+      "beatNotesWithoutAttack": 156
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.643,
+    "beatSupport": 0.74,
+    "beatLift": 0.678,
+    "gridFit": 0.935,
+    "gridLift": 0.883,
+    "tempo": 0.46,
+    "downbeat": 0.251,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "rjnyt70H5Cw",
+   "title": "love story x golden brown",
+   "min": 2.21,
+   "bpm": 107.2,
+   "beats": 223,
+   "attacks": 500,
+   "attacksPerSec": 3.78,
+   "beatsWithAttack": 0.3,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 105,
+      "perSec": 0.79,
+      "onAttack": 0.276,
+      "randomBaseline": 0.171,
+      "lift": 0.126,
+      "attackCoverage": 0.06,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 76
+     },
+     "normal": {
+      "notes": 249,
+      "perSec": 1.88,
+      "onAttack": 0.329,
+      "randomBaseline": 0.213,
+      "lift": 0.148,
+      "attackCoverage": 0.172,
+      "offbeat": 55,
+      "beatNotesWithoutAttack": 131
+     },
+     "hard": {
+      "notes": 311,
+      "perSec": 2.35,
+      "onAttack": 0.309,
+      "randomBaseline": 0.215,
+      "lift": 0.119,
+      "attackCoverage": 0.202,
+      "offbeat": 141,
+      "beatNotesWithoutAttack": 115
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 110,
+      "perSec": 0.83,
+      "onAttack": 0.4,
+      "randomBaseline": 0.173,
+      "lift": 0.275,
+      "attackCoverage": 0.088,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 66
+     },
+     "normal": {
+      "notes": 210,
+      "perSec": 1.59,
+      "onAttack": 0.39,
+      "randomBaseline": 0.2,
+      "lift": 0.238,
+      "attackCoverage": 0.168,
+      "offbeat": 78,
+      "beatNotesWithoutAttack": 82
+     },
+     "hard": {
+      "notes": 350,
+      "perSec": 2.64,
+      "onAttack": 0.363,
+      "randomBaseline": 0.223,
+      "lift": 0.18,
+      "attackCoverage": 0.268,
+      "offbeat": 189,
+      "beatNotesWithoutAttack": 102
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.622,
+    "beatSupport": 0.9,
+    "beatLift": 0.845,
+    "gridFit": 0.898,
+    "gridLift": 0.806,
+    "tempo": 0.207,
+    "downbeat": 0.075,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "sJllopnzwdU",
+   "title": "Tareefan",
+   "min": 3.1,
+   "bpm": 97.9,
+   "beats": 298,
+   "attacks": 1022,
+   "attacksPerSec": 5.49,
+   "beatsWithAttack": 0.329,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 142,
+      "perSec": 0.76,
+      "onAttack": 0.352,
+      "randomBaseline": 0.331,
+      "lift": 0.032,
+      "attackCoverage": 0.05,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 92
+     },
+     "normal": {
+      "notes": 384,
+      "perSec": 2.06,
+      "onAttack": 0.396,
+      "randomBaseline": 0.31,
+      "lift": 0.125,
+      "attackCoverage": 0.156,
+      "offbeat": 162,
+      "beatNotesWithoutAttack": 141
+     },
+     "hard": {
+      "notes": 432,
+      "perSec": 2.32,
+      "onAttack": 0.373,
+      "randomBaseline": 0.306,
+      "lift": 0.097,
+      "attackCoverage": 0.161,
+      "offbeat": 237,
+      "beatNotesWithoutAttack": 125
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 147,
+      "perSec": 0.79,
+      "onAttack": 0.361,
+      "randomBaseline": 0.333,
+      "lift": 0.041,
+      "attackCoverage": 0.056,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 94
+     },
+     "normal": {
+      "notes": 302,
+      "perSec": 1.62,
+      "onAttack": 0.404,
+      "randomBaseline": 0.311,
+      "lift": 0.135,
+      "attackCoverage": 0.126,
+      "offbeat": 154,
+      "beatNotesWithoutAttack": 95
+     },
+     "hard": {
+      "notes": 486,
+      "perSec": 2.61,
+      "onAttack": 0.405,
+      "randomBaseline": 0.302,
+      "lift": 0.147,
+      "attackCoverage": 0.202,
+      "offbeat": 306,
+      "beatNotesWithoutAttack": 114
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.487,
+    "beatSupport": 0.664,
+    "beatLift": 0.52,
+    "gridFit": 0.904,
+    "gridLift": 0.779,
+    "tempo": 0.157,
+    "downbeat": 0.141,
+    "needsReview": true,
+    "reason": "rhythm grid fits the sounds poorly"
+   }
+  },
+  {
+   "id": "slN2QlYr_-c",
+   "title": "Rakhlo Tum Chupaake",
+   "min": 3.43,
+   "bpm": 125.9,
+   "beats": 430,
+   "attacks": 901,
+   "attacksPerSec": 4.38,
+   "beatsWithAttack": 0.298,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 189,
+      "perSec": 0.92,
+      "onAttack": 0.381,
+      "randomBaseline": 0.254,
+      "lift": 0.17,
+      "attackCoverage": 0.085,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 117
+     },
+     "normal": {
+      "notes": 300,
+      "perSec": 1.46,
+      "onAttack": 0.36,
+      "randomBaseline": 0.28,
+      "lift": 0.111,
+      "attackCoverage": 0.129,
+      "offbeat": 19,
+      "beatNotesWithoutAttack": 177
+     },
+     "hard": {
+      "notes": 342,
+      "perSec": 1.66,
+      "onAttack": 0.363,
+      "randomBaseline": 0.269,
+      "lift": 0.128,
+      "attackCoverage": 0.15,
+      "offbeat": 56,
+      "beatNotesWithoutAttack": 179
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 196,
+      "perSec": 0.95,
+      "onAttack": 0.398,
+      "randomBaseline": 0.255,
+      "lift": 0.192,
+      "attackCoverage": 0.094,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 118
+     },
+     "normal": {
+      "notes": 317,
+      "perSec": 1.54,
+      "onAttack": 0.341,
+      "randomBaseline": 0.271,
+      "lift": 0.095,
+      "attackCoverage": 0.129,
+      "offbeat": 52,
+      "beatNotesWithoutAttack": 172
+     },
+     "hard": {
+      "notes": 379,
+      "perSec": 1.84,
+      "onAttack": 0.322,
+      "randomBaseline": 0.259,
+      "lift": 0.085,
+      "attackCoverage": 0.148,
+      "offbeat": 109,
+      "beatNotesWithoutAttack": 174
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.623,
+    "beatSupport": 0.765,
+    "beatLift": 0.704,
+    "gridFit": 0.944,
+    "gridLift": 0.861,
+    "tempo": 0.383,
+    "downbeat": 0.172,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "TMkAN0ewx_8",
+   "title": "freaked out (RJ Pasin remix)",
+   "min": 1.18,
+   "bpm": 113.1,
+   "beats": 130,
+   "attacks": 436,
+   "attacksPerSec": 6.18,
+   "beatsWithAttack": 0.354,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 61,
+      "perSec": 0.86,
+      "onAttack": 0.344,
+      "randomBaseline": 0.393,
+      "lift": -0.081,
+      "attackCoverage": 0.064,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 40
+     },
+     "normal": {
+      "notes": 91,
+      "perSec": 1.29,
+      "onAttack": 0.407,
+      "randomBaseline": 0.374,
+      "lift": 0.053,
+      "attackCoverage": 0.112,
+      "offbeat": 2,
+      "beatNotesWithoutAttack": 52
+     },
+     "hard": {
+      "notes": 102,
+      "perSec": 1.44,
+      "onAttack": 0.402,
+      "randomBaseline": 0.363,
+      "lift": 0.062,
+      "attackCoverage": 0.119,
+      "offbeat": 14,
+      "beatNotesWithoutAttack": 52
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 63,
+      "perSec": 0.89,
+      "onAttack": 0.524,
+      "randomBaseline": 0.397,
+      "lift": 0.211,
+      "attackCoverage": 0.101,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 30
+     },
+     "normal": {
+      "notes": 84,
+      "perSec": 1.19,
+      "onAttack": 0.44,
+      "randomBaseline": 0.381,
+      "lift": 0.096,
+      "attackCoverage": 0.11,
+      "offbeat": 3,
+      "beatNotesWithoutAttack": 45
+     },
+     "hard": {
+      "notes": 161,
+      "perSec": 2.28,
+      "onAttack": 0.453,
+      "randomBaseline": 0.335,
+      "lift": 0.178,
+      "attackCoverage": 0.202,
+      "offbeat": 81,
+      "beatNotesWithoutAttack": 45
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.517,
+    "beatSupport": 0.685,
+    "beatLift": 0.579,
+    "gridFit": 0.87,
+    "gridLift": 0.729,
+    "tempo": 0.308,
+    "downbeat": 0.133,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "UAv6-s_VG9E",
+   "title": "Aaj",
+   "min": 5.01,
+   "bpm": 90.1,
+   "beats": 450,
+   "attacks": 1286,
+   "attacksPerSec": 4.28,
+   "beatsWithAttack": 0.207,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 210,
+      "perSec": 0.7,
+      "onAttack": 0.229,
+      "randomBaseline": 0.214,
+      "lift": 0.018,
+      "attackCoverage": 0.038,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 162
+     },
+     "normal": {
+      "notes": 629,
+      "perSec": 2.09,
+      "onAttack": 0.235,
+      "randomBaseline": 0.25,
+      "lift": -0.019,
+      "attackCoverage": 0.125,
+      "offbeat": 249,
+      "beatNotesWithoutAttack": 298
+     },
+     "hard": {
+      "notes": 707,
+      "perSec": 2.35,
+      "onAttack": 0.236,
+      "randomBaseline": 0.248,
+      "lift": -0.015,
+      "attackCoverage": 0.141,
+      "offbeat": 358,
+      "beatNotesWithoutAttack": 273
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 227,
+      "perSec": 0.75,
+      "onAttack": 0.225,
+      "randomBaseline": 0.216,
+      "lift": 0.011,
+      "attackCoverage": 0.041,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 176
+     },
+     "normal": {
+      "notes": 459,
+      "perSec": 1.53,
+      "onAttack": 0.264,
+      "randomBaseline": 0.242,
+      "lift": 0.029,
+      "attackCoverage": 0.1,
+      "offbeat": 221,
+      "beatNotesWithoutAttack": 178
+     },
+     "hard": {
+      "notes": 749,
+      "perSec": 2.49,
+      "onAttack": 0.274,
+      "randomBaseline": 0.247,
+      "lift": 0.035,
+      "attackCoverage": 0.167,
+      "offbeat": 457,
+      "beatNotesWithoutAttack": 221
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.562,
+    "beatSupport": 0.803,
+    "beatLift": 0.687,
+    "gridFit": 0.92,
+    "gridLift": 0.832,
+    "tempo": 0.139,
+    "downbeat": 0.109,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "vxUBYHz_q1I",
+   "title": "Attention",
+   "min": 3.52,
+   "bpm": 99.9,
+   "beats": 352,
+   "attacks": 847,
+   "attacksPerSec": 4.01,
+   "beatsWithAttack": 0.33,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 154,
+      "perSec": 0.73,
+      "onAttack": 0.377,
+      "randomBaseline": 0.227,
+      "lift": 0.193,
+      "attackCoverage": 0.068,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 96
+     },
+     "normal": {
+      "notes": 301,
+      "perSec": 1.42,
+      "onAttack": 0.362,
+      "randomBaseline": 0.219,
+      "lift": 0.183,
+      "attackCoverage": 0.129,
+      "offbeat": 30,
+      "beatNotesWithoutAttack": 168
+     },
+     "hard": {
+      "notes": 346,
+      "perSec": 1.64,
+      "onAttack": 0.35,
+      "randomBaseline": 0.22,
+      "lift": 0.167,
+      "attackCoverage": 0.144,
+      "offbeat": 88,
+      "beatNotesWithoutAttack": 164
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 174,
+      "perSec": 0.82,
+      "onAttack": 0.385,
+      "randomBaseline": 0.23,
+      "lift": 0.201,
+      "attackCoverage": 0.079,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 107
+     },
+     "normal": {
+      "notes": 309,
+      "perSec": 1.46,
+      "onAttack": 0.392,
+      "randomBaseline": 0.223,
+      "lift": 0.217,
+      "attackCoverage": 0.144,
+      "offbeat": 60,
+      "beatNotesWithoutAttack": 147
+     },
+     "hard": {
+      "notes": 480,
+      "perSec": 2.27,
+      "onAttack": 0.338,
+      "randomBaseline": 0.221,
+      "lift": 0.15,
+      "attackCoverage": 0.195,
+      "offbeat": 216,
+      "beatNotesWithoutAttack": 159
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.662,
+    "beatSupport": 0.873,
+    "beatLift": 0.819,
+    "gridFit": 0.893,
+    "gridLift": 0.8,
+    "tempo": 0.554,
+    "downbeat": 0.077,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "XfEMj-z3TtA",
+   "title": "STAY",
+   "min": 2.36,
+   "bpm": 84.9,
+   "beats": 198,
+   "attacks": 567,
+   "attacksPerSec": 4,
+   "beatsWithAttack": 0.399,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 93,
+      "perSec": 0.66,
+      "onAttack": 0.419,
+      "randomBaseline": 0.194,
+      "lift": 0.28,
+      "attackCoverage": 0.074,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 54
+     },
+     "normal": {
+      "notes": 252,
+      "perSec": 1.78,
+      "onAttack": 0.5,
+      "randomBaseline": 0.214,
+      "lift": 0.364,
+      "attackCoverage": 0.238,
+      "offbeat": 110,
+      "beatNotesWithoutAttack": 69
+     },
+     "hard": {
+      "notes": 293,
+      "perSec": 2.07,
+      "onAttack": 0.437,
+      "randomBaseline": 0.232,
+      "lift": 0.267,
+      "attackCoverage": 0.243,
+      "offbeat": 161,
+      "beatNotesWithoutAttack": 63
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 92,
+      "perSec": 0.65,
+      "onAttack": 0.489,
+      "randomBaseline": 0.185,
+      "lift": 0.373,
+      "attackCoverage": 0.085,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 47
+     },
+     "normal": {
+      "notes": 184,
+      "perSec": 1.3,
+      "onAttack": 0.44,
+      "randomBaseline": 0.228,
+      "lift": 0.275,
+      "attackCoverage": 0.15,
+      "offbeat": 91,
+      "beatNotesWithoutAttack": 48
+     },
+     "hard": {
+      "notes": 297,
+      "perSec": 2.09,
+      "onAttack": 0.444,
+      "randomBaseline": 0.236,
+      "lift": 0.273,
+      "attackCoverage": 0.247,
+      "offbeat": 179,
+      "beatNotesWithoutAttack": 58
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.572,
+    "beatSupport": 0.707,
+    "beatLift": 0.601,
+    "gridFit": 0.891,
+    "gridLift": 0.785,
+    "tempo": 0.447,
+    "downbeat": 0.196,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "XlOBtQSjYRU",
+   "title": "Chaar Diwaari x @raftaarmusic - FAREBI (Live) | What We Cookin?",
+   "min": 4.01,
+   "bpm": 90.1,
+   "beats": 361,
+   "attacks": 1226,
+   "attacksPerSec": 5.09,
+   "beatsWithAttack": 0.321,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 168,
+      "perSec": 0.7,
+      "onAttack": 0.369,
+      "randomBaseline": 0.31,
+      "lift": 0.086,
+      "attackCoverage": 0.059,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 106
+     },
+     "normal": {
+      "notes": 379,
+      "perSec": 1.57,
+      "onAttack": 0.385,
+      "randomBaseline": 0.296,
+      "lift": 0.127,
+      "attackCoverage": 0.144,
+      "offbeat": 95,
+      "beatNotesWithoutAttack": 181
+     },
+     "hard": {
+      "notes": 469,
+      "perSec": 1.95,
+      "onAttack": 0.39,
+      "randomBaseline": 0.296,
+      "lift": 0.133,
+      "attackCoverage": 0.185,
+      "offbeat": 206,
+      "beatNotesWithoutAttack": 164
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 165,
+      "perSec": 0.69,
+      "onAttack": 0.358,
+      "randomBaseline": 0.303,
+      "lift": 0.078,
+      "attackCoverage": 0.055,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 106
+     },
+     "normal": {
+      "notes": 313,
+      "perSec": 1.3,
+      "onAttack": 0.403,
+      "randomBaseline": 0.284,
+      "lift": 0.165,
+      "attackCoverage": 0.122,
+      "offbeat": 110,
+      "beatNotesWithoutAttack": 130
+     },
+     "hard": {
+      "notes": 495,
+      "perSec": 2.06,
+      "onAttack": 0.368,
+      "randomBaseline": 0.293,
+      "lift": 0.106,
+      "attackCoverage": 0.179,
+      "offbeat": 273,
+      "beatNotesWithoutAttack": 145
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.529,
+    "beatSupport": 0.671,
+    "beatLift": 0.561,
+    "gridFit": 0.868,
+    "gridLift": 0.772,
+    "tempo": 0.35,
+    "downbeat": 0.134,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "yz4me7Vwr1w",
+   "title": "Genie In a Bottle",
+   "min": 3.63,
+   "bpm": 87.8,
+   "beats": 319,
+   "attacks": 901,
+   "attacksPerSec": 4.14,
+   "beatsWithAttack": 0.442,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 159,
+      "perSec": 0.73,
+      "onAttack": 0.421,
+      "randomBaseline": 0.252,
+      "lift": 0.227,
+      "attackCoverage": 0.074,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 92
+     },
+     "normal": {
+      "notes": 322,
+      "perSec": 1.48,
+      "onAttack": 0.432,
+      "randomBaseline": 0.245,
+      "lift": 0.247,
+      "attackCoverage": 0.159,
+      "offbeat": 48,
+      "beatNotesWithoutAttack": 152
+     },
+     "hard": {
+      "notes": 412,
+      "perSec": 1.89,
+      "onAttack": 0.367,
+      "randomBaseline": 0.243,
+      "lift": 0.163,
+      "attackCoverage": 0.173,
+      "offbeat": 153,
+      "beatNotesWithoutAttack": 147
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 184,
+      "perSec": 0.85,
+      "onAttack": 0.451,
+      "randomBaseline": 0.245,
+      "lift": 0.273,
+      "attackCoverage": 0.094,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 101
+     },
+     "normal": {
+      "notes": 346,
+      "perSec": 1.59,
+      "onAttack": 0.419,
+      "randomBaseline": 0.243,
+      "lift": 0.233,
+      "attackCoverage": 0.166,
+      "offbeat": 101,
+      "beatNotesWithoutAttack": 133
+     },
+     "hard": {
+      "notes": 556,
+      "perSec": 2.56,
+      "onAttack": 0.374,
+      "randomBaseline": 0.227,
+      "lift": 0.191,
+      "attackCoverage": 0.242,
+      "offbeat": 297,
+      "beatNotesWithoutAttack": 144
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.618,
+    "beatSupport": 0.837,
+    "beatLift": 0.764,
+    "gridFit": 0.976,
+    "gridLift": 0.95,
+    "tempo": 0.053,
+    "downbeat": 0.129,
+    "needsReview": false,
+    "reason": ""
+   }
+  },
+  {
+   "id": "_GWKkqNoyEA",
+   "title": "Counting Stars",
+   "min": 4.29,
+   "bpm": 122.2,
+   "beats": 519,
+   "attacks": 1421,
+   "attacksPerSec": 5.52,
+   "beatsWithAttack": 0.424,
+   "diffs": {
+    "legacy": {
+     "easy": {
+      "notes": 243,
+      "perSec": 0.94,
+      "onAttack": 0.391,
+      "randomBaseline": 0.296,
+      "lift": 0.135,
+      "attackCoverage": 0.073,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 148
+     },
+     "normal": {
+      "notes": 474,
+      "perSec": 1.84,
+      "onAttack": 0.439,
+      "randomBaseline": 0.314,
+      "lift": 0.182,
+      "attackCoverage": 0.156,
+      "offbeat": 34,
+      "beatNotesWithoutAttack": 240
+     },
+     "hard": {
+      "notes": 543,
+      "perSec": 2.11,
+      "onAttack": 0.413,
+      "randomBaseline": 0.298,
+      "lift": 0.163,
+      "attackCoverage": 0.167,
+      "offbeat": 126,
+      "beatNotesWithoutAttack": 225
+     }
+    },
+    "events": {
+     "easy": {
+      "notes": 265,
+      "perSec": 1.03,
+      "onAttack": 0.453,
+      "randomBaseline": 0.306,
+      "lift": 0.212,
+      "attackCoverage": 0.09,
+      "offbeat": 0,
+      "beatNotesWithoutAttack": 145
+     },
+     "normal": {
+      "notes": 498,
+      "perSec": 1.94,
+      "onAttack": 0.428,
+      "randomBaseline": 0.309,
+      "lift": 0.172,
+      "attackCoverage": 0.16,
+      "offbeat": 96,
+      "beatNotesWithoutAttack": 215
+     },
+     "hard": {
+      "notes": 721,
+      "perSec": 2.8,
+      "onAttack": 0.386,
+      "randomBaseline": 0.304,
+      "lift": 0.118,
+      "attackCoverage": 0.208,
+      "offbeat": 294,
+      "beatNotesWithoutAttack": 232
+     }
+    }
+   },
+   "confidence": {
+    "overall": 0.667,
+    "beatSupport": 0.898,
+    "beatLift": 0.851,
+    "gridFit": 0.929,
+    "gridLift": 0.837,
+    "tempo": 0.438,
+    "downbeat": 0.068,
+    "needsReview": false,
+    "reason": ""
+   }
+  }
+ ]
+}

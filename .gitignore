@@ -1,0 +1,41 @@
+# ---- secrets: never upload ----
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+secrets.*
+secret.*
+*.secret
+credentials*.json
+service-account*.json
+*apikey*
+*api_key*
+*api-key*
+cookies.txt
+*.cookies
+.claude/settings.local.json
+
+# ---- big / generated files ----
+cache/
+exports/
+*.mp4
+__pycache__/
+*.pyc
+node_modules/
+
+# ---- OS / editor junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# ---- Rockstar GTA art: personal use only, never published ----
+assets/gta/*

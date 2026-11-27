@@ -1,4 +1,9 @@
 "use strict";
+/* Where the game server lives (2026-11-27): the local server when the page comes from it
+   (Music Drift.bat), otherwise the cloud API on Render that does YouTube for the web version. */
+const API_CLOUD = "https://music-drift-api.onrender.com";
+const API = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) ? "" : API_CLOUD;
+const apiUrl = p => API + p;
 /* Shared helpers + globals used by every module. */
 const $ = id => document.getElementById(id);
 const clamp = (v, a, b) => v < a ? a : v > b ? b : v;

@@ -57,7 +57,7 @@ async function itunesArt(artist, track){
   const term = (artist + " " + track).trim(); if(!term) return null;
   const qs = new URLSearchParams({ term, entity: "song", limit: "8" }).toString();
   let data = null;
-  try{ if(serverOK){ const r = await fetch("/api/itunes?" + qs); if(r.ok) data = await r.json(); } }catch{}
+  try{ if(serverOK){ const r = await fetch(apiUrl("/api/itunes?") + qs); if(r.ok) data = await r.json(); } }catch{}
   if(!data){ try{ const r = await fetch("https://itunes.apple.com/search?" + qs); if(r.ok) data = await r.json(); }catch{} }
   const res = (data && data.results) || [];
   if(!res.length) return null;
@@ -70,7 +70,7 @@ async function itunesArt(artist, track){
   return { url: (hit.artworkUrl100 || "").replace(/\/\d+x\d+bb\./, "/600x600bb."), album: hit.collectionName, artist: hit.artistName };
 }
 
-function proxied(url){ return serverOK ? "/api/img?url=" + encodeURIComponent(url) : url; }
+function proxied(url){ return serverOK ? apiUrl("/api/img?url=") + encodeURIComponent(url) : url; }
 
 function loadImage(src){
   return new Promise((res, rej) => {

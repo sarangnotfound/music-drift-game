@@ -1,0 +1,16 @@
+# Render blueprint: the Music Drift API (cloud mode of server.py) for the GitHub Pages site.
+services:
+  - type: web
+    name: music-drift-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/ping
+    autoDeploy: true
+    envVars:
+      - key: CLOUD
+        value: "1"
+      - key: ALLOW_ORIGINS
+        value: https://sarangnotfound.github.io,http://localhost:8765,http://127.0.0.1:8765
+      - key: YT_COOKIES
+        sync: false

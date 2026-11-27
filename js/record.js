@@ -100,7 +100,7 @@ async function onRecorded(){
   const info = displayInfo(track), base = safeName(`${info.artist ? info.artist + " - " : ""}${info.name} (Music Drift)`);
   show("exportModal"); exStage("work", `Converting to MP4… (${(raw.size / 1e6).toFixed(0)} MB recorded)`);
   let blob = null, ext = raw.type.includes("mp4") ? "mp4" : "webm", saved = "";
-  if(await checkServer()){
+  if(!API && await checkServer()){   // MP4 conversion needs the local server (ffmpeg)
     try{
       const mark = Rec.markSeen ? `&mark=${((Rec.markSeen - Rec.t0) / 1000).toFixed(2)}` : "";
       const r = await fetch(`/api/tomp4?sync=1${mark}&name=` + encodeURIComponent(base), { method: "POST", body: raw, headers: { "Content-Type": raw.type } });

@@ -50,7 +50,7 @@ async function lrclib(path, params){
     if(r.ok) return r.json();
   }catch{ /* CORS/network: fall back to the local proxy */ }
   if(typeof serverOK !== "undefined" && serverOK){
-    const r = await fetch("/api/lrclib?path=" + encodeURIComponent(path) + "&" + qs);
+    const r = await fetch(apiUrl("/api/lrclib?path=") + encodeURIComponent(path) + "&" + qs);
     if(r.ok) return r.json();
   }
   return null;

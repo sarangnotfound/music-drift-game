@@ -31,10 +31,63 @@ GTA_EXT = (".png", ".jpg", ".jpeg", ".webp", ".gif")
 PORT = int(os.environ.get("PORT", "8765"))
 YT_RE = re.compile(r"^https?://([a-z0-9-]+\.)?(youtube\.com|youtu\.be|music\.youtube\.com)/", re.I)
 _lock = threading.Lock()
-VERSION = 7          # bump when the API changes; the launcher restarts older servers
+VERSION = 8          # bump when the API changes; the launcher restarts older servers
 _httpd = None
 _last_seen = time.time()
 ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+
+# ---- cloud mode (CLOUD=1, e.g. on Render): an API for the GitHub Pages site ----
+# Only the YouTube / lyrics / artwork endpoints, only for the allowed web origins, rate-limited.
+CLOUD = os.environ.get("CLOUD") == "1"
+ALLOW_ORIGINS = {o.strip() for o in os.environ.get(
+    "ALLOW_ORIGINS", "https://sarangnotfound.github.io,http://localhost:8765,http://127.0.0.1:8765").split(",") if o.strip()}
+YT_PER_HOUR = int(os.environ.get("YT_PER_HOUR", "15"))     # YouTube fetches per visitor per hour
+CACHE_MAX_MB = int(os.environ.get("CACHE_MAX_MB", "400"))
+_hits = {}
+_hits_lock = threading.Lock()
+
+
+def rate_ok(ip):
+    now = time.time()
+    with _hits_lock:
+        q = [t for t in _hits.get(ip, []) if now - t < 3600]
+        if len(q) >= YT_PER_HOUR:
+            _hits[ip] = q
+            return False
+        q.append(now)
+        _hits[ip] = q
+        return True
+
+
+def prune_cache():
+    """Keep the download cache under CACHE_MAX_MB (oldest files go first)."""
+    try:
+        files = [os.path.join(CACHE, f) for f in os.listdir(CACHE)]
+        files = [(os.path.getmtime(f), os.path.getsize(f), f) for f in files if os.path.isfile(f)]
+    except OSError:
+        return
+    total = sum(sz for _, sz, _ in files)
+    for _, sz, f in sorted(files):
+        if total <= CACHE_MAX_MB * 1024 * 1024:
+            break
+        try:
+            os.unlink(f)
+            total -= sz
+        except OSError:
+            pass
+
+
+def cookie_file():
+    """Optional: YouTube cookies (Netscape cookies.txt text) from the YT_COOKIES env var, for when
+    YouTube blocks the cloud server with its "confirm you're not a bot" check."""
+    text = os.environ.get("YT_COOKIES", "").strip()
+    if not text:
+        return None
+    path = os.path.join(tempfile.gettempdir(), "md_yt_cookies.txt")
+    if not os.path.exists(path):
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text + "\n")
+    return path
 
 
 def canonical_url(url):
@@ -115,6 +168,8 @@ def _fetch_youtube_online(url):
         "outtmpl": os.path.join(CACHE, "%(id)s.%(ext)s"),
         "max_filesize": 80 * 1024 * 1024,
     }
+    if cookie_file():
+        opts["cookiefile"] = cookie_file()
     url = canonical_url(url)
     with _lock, yt_dlp.YoutubeDL(opts) as ydl:
         info = ydl.extract_info(url, download=False)
@@ -203,7 +258,24 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         # always serve the latest game files (no stale JS/CSS after an update)
         if not self.path.startswith("/api/"):
             self.send_header("Cache-Control", "no-cache")
+        origin = self.headers.get("Origin") if hasattr(self, "headers") and self.headers else None
+        if CLOUD and origin in ALLOW_ORIGINS:
+            self.send_header("Access-Control-Allow-Origin", origin)
+            self.send_header("Vary", "Origin")
+            self.send_header("Access-Control-Expose-Headers", "X-Title, X-Artist, X-Track, X-Thumb")
         super().end_headers()
+
+    def do_OPTIONS(self):
+        self.send_response(204)
+        self.send_header("Access-Control-Allow-Methods", "GET, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+        self.send_header("Access-Control-Max-Age", "86400")
+        self.send_header("Content-Length", "0")
+        self.end_headers()
+
+    def client_ip(self):
+        fwd = self.headers.get("X-Forwarded-For", "")
+        return fwd.split(",")[0].strip() if fwd else self.client_address[0]
 
     def log_message(self, fmt, *args):
         sys.stderr.write("  " + (fmt % args) + "\n")
@@ -289,6 +361,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         global _last_seen
         _last_seen = time.time()
         parsed = urllib.parse.urlparse(self.path)
+        if CLOUD:   # uploads (MP4 export, images) are for the local game only
+            return self._json(404, {"error": "not available on the web server"})
         if parsed.path == "/api/gtaimages":
             # save one picked image into assets/gta (Settings -> Worlds -> City billboard images)
             length = int(self.headers.get("Content-Length") or 0)
@@ -390,8 +464,15 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         global _last_seen
         _last_seen = time.time()
         parsed = urllib.parse.urlparse(self.path)
+        if CLOUD:
+            if parsed.path == "/":
+                return self._raw(200, "text/plain; charset=utf-8", b"Music Drift API: https://sarangnotfound.github.io/music-drift-game/")
+            if not parsed.path.startswith("/api/") or parsed.path in ("/api/quit", "/api/gtaimages"):
+                return self._json(404, {"error": "not found"})
+            if parsed.path == "/api/yt" and not rate_ok(self.client_ip()):
+                return self._json(429, {"error": f"Too many YouTube songs this hour (limit {YT_PER_HOUR}). Try again later, or load an audio file."})
         if parsed.path == "/api/ping":
-            return self._json(200, {"ok": True, "v": VERSION})
+            return self._json(200, {"ok": True, "v": VERSION, "cloud": CLOUD})
         if parsed.path == "/api/quit":
             # used by the launcher to replace an outdated server
             threading.Thread(target=_httpd.shutdown, daemon=True).start()
@@ -411,6 +492,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 return self._json(500, {"error": msg[:300]})
             with open(path, "rb") as f:
                 data = f.read()
+            if CLOUD:
+                prune_cache()
             self.send_response(200)
             self.send_header("Content-Type", mimetypes.guess_type(path)[0] or "audio/mp4")
             self.send_header("Content-Length", str(len(data)))
@@ -490,13 +573,13 @@ if __name__ == "__main__":
     if "--idle-exit" in sys.argv:
         i = sys.argv.index("--idle-exit")
         idle = float(sys.argv[i + 1]) if i + 1 < len(sys.argv) else 15
-    with Server(("127.0.0.1", PORT), Handler) as httpd:
+    with Server(("0.0.0.0" if CLOUD else "127.0.0.1", PORT), Handler) as httpd:
         _httpd = httpd
         if idle:
             threading.Thread(target=idle_watch, args=(httpd, idle), daemon=True).start()
         link = f"http://localhost:{PORT}"
         print(f"\n  Music Drift running at {link}  (Ctrl+C to stop)\n")
-        if "--no-browser" not in sys.argv:
+        if "--no-browser" not in sys.argv and not CLOUD:
             threading.Timer(0.6, lambda: webbrowser.open(link)).start()
         try:
             httpd.serve_forever()

@@ -14,7 +14,7 @@ rem curl.exe ships with Windows 10/11; 127.0.0.1 avoids slow IPv6/proxy lookups
 set "PING=curl.exe -s -f -m 2 -o nul http://127.0.0.1:8765/api/ping"
 
 rem ---- already running? reuse it if it is this version, otherwise replace it ----
-set "SERVER_V=7"
+set "SERVER_V=8"
 %PING% >nul 2>nul
 if not errorlevel 1 (
   curl.exe -s -m 2 http://127.0.0.1:8765/api/ping | findstr /c:"\"v\": %SERVER_V%" >nul && goto open

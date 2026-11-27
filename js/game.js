@@ -236,7 +236,7 @@ async function searchLyrics(token){
   if(track.meta.url && serverOK){
     setLyricStatus("Checking the video's captions…", false);
     try{
-      const r = await fetch("/api/ytsubs?url=" + encodeURIComponent(track.meta.url));
+      const r = await fetch(apiUrl("/api/ytsubs?url=") + encodeURIComponent(track.meta.url));
       const j = r.ok ? await r.json() : null;
       if(token !== loadToken) return;
       if(j && j.lines && j.lines.length){
@@ -276,15 +276,17 @@ async function handleFile(f){
 /** Is the local game server reachable? Also keeps a launcher-started server alive while the game is open. */
 async function checkServer(){
   try{
-    const r = await withTimeout(fetch("/api/ping", { cache: "no-store" }), 2500);
+    // the free cloud server sleeps when unused and takes up to a minute to wake
+    const r = await withTimeout(fetch(apiUrl("/api/ping"), { cache: "no-store" }), API ? 75000 : 2500);
     serverOK = !!(r && r.ok && (await r.json()).ok);
   }catch{ serverOK = false; }
-  show("ytHint", !serverOK); $("ytRow").style.opacity = serverOK ? 1 : 0.5;
+  if(!API){ show("ytHint", !serverOK); $("ytRow").style.opacity = serverOK ? 1 : 0.5; }
   return serverOK;
 }
 checkServer();
 setInterval(checkServer, 60000);
-const NO_SERVER = "The game server isn't running. Double-click “Music Drift.bat” to start it, then try again.";
+const NO_SERVER = API ? "The YouTube server isn't responding right now. Try again in a minute, or load an audio file."
+  : "The game server isn't running. Double-click “Music Drift.bat” to start it, then try again.";
 const YT_LINK = /^(https?:\/\/)?([a-z0-9-]+\.)?(youtube\.com|youtu\.be)\//i;
 
 async function loadYT(url){
@@ -292,11 +294,13 @@ async function loadYT(url){
   if(!url) return menuError("Paste a YouTube or YouTube Music link first.");
   if(!/^https?:/i.test(url)) url = "https://" + url;
   if(!YT_LINK.test(url)) return menuError("That doesn't look like a YouTube or YouTube Music link.");
-  if(!(await checkServer())) return menuError(NO_SERVER);
+  if(API && !serverOK){ $("ytHint").textContent = "Waking up the YouTube server… this can take up to a minute the first time."; show("ytHint", true); }
+  const up = serverOK || await checkServer(); show("ytHint", false);
+  if(!up) return menuError(NO_SERVER);
   return loadAudio(async () => {
     setStatus("Downloading from YouTube");
     let r;
-    try{ r = await fetch("/api/yt?url=" + encodeURIComponent(url)); }
+    try{ r = await fetch(apiUrl("/api/yt?url=") + encodeURIComponent(url)); }
     catch{ serverOK = false; throw new Error(NO_SERVER); }
     if(!r.ok){ let m = "Download failed."; try{ m = (await r.json()).error || m; }catch{} throw new Error(m); }
     const h = k => { const v = r.headers.get(k); return v ? decodeURIComponent(v) : ""; };

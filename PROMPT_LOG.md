@@ -116,3 +116,7 @@ Beat-synced, varied drop camera choreography.
 - (5 images) "you can use these images as elements of some worlds, and make some normal gta6 theme worlds and detect automatically if the song is from gta6 and if yes make the bg in song selection area too gta6 theme"
 - (pasted the 57-song GTA VI soundtrack list) "these are all the gta6 songs"
 - (screenshot of the GTA badge) "make gta song thing clickable and when clicked gta worlds are off (gta worlds are default on)"
+
+## 2026-11-27
+- "Create a new private GitHub repository for this project with github account sarangnotfound and push it. Add a .gitignore that protects my .env file and any API keys..."
+- "make a new repo" · "add a README to the repo and host the app on web and return a link that can i share" · "use github to do this not on my pc" · chose "Make main repo public" · "why are you removing gta images?" · "Yes, publish without" · "Yes, delete & recreate"

@@ -577,3 +577,9 @@ Request: the drop camera should move left, then right, then up and so on, much m
 - server.py VERSION 7 (launcher SERVER_V was stale at 4 → 7, so it no longer restarts the server every launch).
 - Verified: city contact sheet 0 errors; detection cases (true for GTA titles / soundtrack, false for "X Gon Give It", "Go Easy - Lil Peep", normal songs); demo loaded as a GTA song → menu + schedule all `gt_`, normal schedules never `gt_`; auto play no console errors; tutorial logic checked with a hand-driven clock; sync suite unchanged.
 - Follow-up: the GTA badge on the song panel is now a button. Click → city worlds off for GTA songs (normal worlds, normal menu background, outline badge "GTA song · city worlds off"); click again → on. Stored as `cityWorlds` (default on). Checked: on → all `gt_`; off → normal worlds and no pink theme; setting persists.
+
+## 2026-11-27 — GitHub repo + web hosting
+- Public repo: https://github.com/sarangnotfound/music-drift-game. Played on GitHub Pages (main, root): https://sarangnotfound.github.io/music-drift-game/
+- README.md added. .gitignore keeps .env files, keys, cookies, cache/, exports/, *.mp4 and assets/gta/* (Rockstar art, personal use only) out of git.
+- The first private repo still had the GTA images in its history (reachable through the Activity page after a force-push), so it was deleted and recreated public with only the clean commit. Commits use the GitHub no-reply address.
+- Web version runs with no server (local files, demo, all worlds and modes); YouTube, synced lyrics and MP4 export need `server.py` locally. Checked live: all files 200, demo loads and plays, only expected 404s (/api/*, assets/gta).
